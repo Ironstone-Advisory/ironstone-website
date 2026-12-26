@@ -1,0 +1,21 @@
+title: IA Prime
+description: Ironstone Advisory. A GitHub Pages mirror of ironstoneadvisory.com.
+url: ""
+baseurl: "/ironstone-website"   # project Pages site; set to "" if a custom domain is used
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - capture/
+  - README.md
+  - CAPTURE-NOTES.md
+  - LICENSE-NOTICE.md
+  - LICENSE
+  - docs/
+  - CITATION.cff
+  - manifest.csv
+  - Gemfile
+  - Gemfile.lock
+live_site: https://www.ironstoneadvisory.com
+booking_url: https://calendar.app.google/jL59d3XpvRE3d7rM9

@@ -1,0 +1,48 @@
+/* Ironstone Advisory mirror theme. Colours sampled from the live Google Site, Dec 26, 2026. */
+:root{
+  --navy:#2d365f; --navy-deep:#222745; --ink:#1f2a33; --terracotta:#955843; --rust:#b65e38;
+  --teal:#306d70; --slate:#343740; --cream:#f4f1ea; --paper:#fbf9f4; --muted:#5b6066; --link:#2d365f;
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Raleway,"Helvetica Neue",Arial,sans-serif;line-height:1.75}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{color:var(--rust)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:10}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:1rem;padding:.55rem 1.2rem;background:var(--navy);color:var(--cream)}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--cream);text-decoration:none;font-size:1.25rem}
+.brand:hover{color:#fff}
+.menu summary{list-style:none;cursor:pointer;font-size:1.5rem;color:var(--cream);padding:0 .3rem}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;left:0;top:100%;width:min(320px,90vw);max-height:80vh;overflow:auto;background:#1c1c1c;padding:1rem 1.2rem}
+.menu nav ul{list-style:none;margin:0;padding:0}
+.menu nav ul ul{padding-left:1rem;font-size:.9rem}
+.menu nav a{color:#e8e6e1;text-decoration:none;display:block;padding:.25rem 0}
+.menu nav a:hover{color:#fff}
+.hero{position:relative;overflow:hidden;min-height:260px;display:flex;align-items:center;justify-content:center;padding:3rem 1.5rem;
+  background:
+    radial-gradient(circle at 88% 50%, transparent 92px, var(--teal) 93px, var(--teal) 104px, transparent 105px),
+    radial-gradient(circle at 88% 50%, transparent 125px, rgba(244,241,234,.45) 126px, rgba(244,241,234,.45) 128px, transparent 129px),
+    linear-gradient(115deg, var(--slate) 0 22%, var(--navy) 22% 40%, var(--terracotta) 40% 52%, var(--navy) 52% 74%, var(--navy-deep) 74%);}
+.hero h1{margin:0;color:#fff;font-weight:700;font-size:clamp(2rem,5vw,3.2rem);text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.hero-home{justify-content:flex-start}
+.hero-home h1{text-align:left;max-width:960px;margin:0 auto;width:100%}
+.content{max-width:880px;margin:0 auto;padding:2.2rem 1.5rem 3rem}
+.content h2{font-size:1.75rem;line-height:1.3;margin:2.4rem 0 .8rem;color:var(--ink)}
+.content h3{font-size:1.3rem;line-height:1.35;margin:1.8rem 0 .6rem}
+.content p,.content li{font-size:1rem}
+.content blockquote{border-left:4px solid var(--terracotta);margin:1.2rem 0;padding:.2rem 1rem;background:var(--paper)}
+.content pre,.content code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem}
+.content pre{background:var(--paper);border:1px solid #ddd8cc;padding:1rem;overflow:auto;white-space:pre-wrap}
+.content table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+.content th,.content td{border:1px solid #d8d3c7;padding:.5rem .6rem;vertical-align:top}
+.content th{background:var(--navy);color:var(--cream);text-align:left}
+.img-pending{margin:1.4rem 0;padding:1.4rem;border:1px dashed #b9b2a4;background:var(--paper);color:var(--muted);font-size:.9rem}
+.img-pending span{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;margin-bottom:.3rem}
+.button{display:inline-block;background:var(--navy);color:var(--cream);padding:.65rem 1.4rem;border-radius:4px;text-decoration:none;font-weight:500}
+.button:hover{background:var(--rust);color:#fff}
+.booktime{margin-top:3rem}
+.footer{background:var(--paper);border-top:1px solid #e0dbd0;padding:1.6rem 1.5rem;text-align:center;font-size:.9rem;color:var(--muted)}
+.footer p{margin:.3rem 0}
+.mirror-note{margin-top:.9rem!important;font-size:.8rem}
+@media (max-width:600px){html{font-size:16px}.hero{min-height:200px}}

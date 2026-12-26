@@ -1,0 +1,39 @@
+- title: Home
+  url: /
+- title: What We Do
+  url: /what-we-do/
+  children:
+    - {title: Fractional AI GTM, url: /what-we-do/fractional-ai-gtm/}
+    - {title: Agentic Systems, url: /what-we-do/agentic-systems/}
+    - {title: Business and Software Architecture, url: /what-we-do/architecture/}
+    - {title: How We Work, url: /what-we-do/how-we-work/}
+    - {title: Insurance Software Market Entry, url: /what-we-do/insurance-software-market-entry/}
+    - {title: Professional Services Practice Design, url: /what-we-do/professional-services-practice/}
+    - {title: Ironstone Methods, url: /what-we-do/ironstone-methods/}
+- title: Work
+  url: /work/
+  children:
+    - {title: Testing demand for insurance pricing software, url: /work/marketing-inquiry-worked-example/}
+    - {title: Grey Swan Guild Case Note, url: /work/grey-swan-guild-case-note/}
+    - {title: About Castiles, url: /work/about-castiles/}
+    - {title: Events, url: /work/events/}
+    - {title: Apply to Join the Portfolio, url: /work/apply-to-join-the-portfolio/}
+- title: Insights
+  url: /insights/
+  children:
+    - {title: Weekly Signal, url: /insights/weekly-signal/}
+    - {title: Weekly Signal Archive, url: /insights/weekly-signal-archive/}
+    - {title: Field Notes & Essays, url: /insights/field-notes-essays/}
+    - {title: Books, url: /insights/books/}
+    - {title: Templates, url: /insights/templates/}
+    - {title: Glossary, url: /insights/glossary/}
+    - {title: NeoLibrary, url: /insights/neolibrary/}
+    - {title: Site Index, url: /insights/site-index/}
+- title: About Ironstone
+  url: /about/
+  children:
+    - {title: About Rob, url: /about/about-rob/}
+    - {title: Mission & Values, url: /about/mission-values/}
+    - {title: Partners, url: /about/partners/}
+    - {title: Contact, url: /about/contact/}
+    - {title: Policy, url: /about/policy/}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this material, please cite it as below."
+title: "ironstoneadvisory.com mirror"
+type: dataset
+authors:
+  - family-names: Tyrie
+    given-names: Rob
+    affiliation: "Ironstone Advisory"
+url: "https://www.ironstoneadvisory.com/"
+repository-code: "https://github.com/Ironstone-Advisory/ironstone-website"
+date-released: 2026-12-26
+abstract: "A dated Markdown mirror of the public pages of ironstoneadvisory.com, built for GitHub Pages."
