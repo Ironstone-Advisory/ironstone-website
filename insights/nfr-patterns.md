@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfIRtz9HlyrK-SQaGMaW5gHM-OiYrqnQOUKkV8BjRdfdg2pUJQbn0U6Hg-T1QtKHyrwvWrspjvmqm8g1qymLpa5ki6cwm9pZOCCiASYbX9yWpJkkem4v_F70Dh8BzdoZZWSVMenQ-vzXOUbM11rD1AN2IgZfAjg2w-gyT8Pn4tmUJWZaqLT1FlF8UvjSQeSoePwRuZR06hOjXpOr2HHQhZEbBgLgKrZzcISPFsQ=w1280" alt="Ironstone Methods diagram including the relationship between NFR behaviour, abilities, and constraints." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Ironstone Methods diagram including the relationship between NFR behaviour, abilities, and constraints."><span>Image not yet mirrored</span><em>Ironstone Methods diagram including the relationship between NFR behaviour, abilities, and constraints.</em></figure>
 
 ## NFR Patterns and Abilities
 

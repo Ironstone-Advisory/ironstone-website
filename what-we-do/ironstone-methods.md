@@ -204,6 +204,6 @@ Some guides are still being prepared. [Read why we make the wait useful](../../w
 
 [How our four practices connect](../how-we-work/)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdN_RamYfr2kFaK3bTDpCDzRXb3ad9fYW-prz6t6VfBLfnWsecdnCl4-IlrtvGX1w0oynUm_hzPR5jyPu7jTulKI09ly1A9THKAqopXrGDA3aN5cpx1o0f4puFjsyYhUrwLmNkSCxDszFb56t6vxyRrLbs3iH4B2_6rpV3ic2OgEMAiCb1ceHPUO00CeF_xREYu8n2BP0iBn4aw6r3YbrJw5ZFWBLMSQH-_gQ=w1280" alt="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder."><span>Image not yet mirrored</span><em>Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder.</em></figure>
 
 [Explore practices](https://www.google.com/url?q=https%3A%2F%2Fwww.ironstoneadvisory.com%2Fwhat-we-do%2Fhow-we-work&sa=D&sntz=1&usg=AOvVaw0_FL2yloC3bPOlD6RYn0XK)

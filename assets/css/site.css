@@ -41,7 +41,7 @@ a:hover{color:var(--rust)}
 .img-pending span{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;margin-bottom:.3rem}
 .mirrored-img{margin:1.4rem 0}
 .mirrored-img img{display:block;max-width:100%;height:auto;margin:0 auto}
-.legacy-anchor{scroll-margin-top:1rem}
+.legacy-anchor{scroll-margin-top:5rem}
 .button{display:inline-block;background:var(--navy);color:var(--cream);padding:.65rem 1.4rem;border-radius:4px;text-decoration:none;font-weight:500}
 .button:hover{background:var(--rust);color:#fff}
 .booktime{margin-top:3rem}
