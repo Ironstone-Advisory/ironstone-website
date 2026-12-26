@@ -14,7 +14,7 @@ Give a bright 24-year-old and a 62-year-old all the computing power they can use
 
 By Rob Tyrie · Toronto · December 13, 2026
 
-<figure class="img-pending" role="img" aria-label="Close-up of the beige front panel of a Gateway 2000 Pentium PC."><span>Image not yet mirrored</span><em>Close-up of the beige front panel of a Gateway 2000 Pentium PC.</em></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gateway_2000_P5-75_close-up.jpg?width=1280" alt="Close-up of the beige front panel of a Gateway 2000 Pentium PC." loading="lazy" decoding="async"></figure>
 
 Gateway 2000 P5-75, shown as a period illustration. Photo: [phreakindee / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gateway_2000_P5-75_close-up.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 

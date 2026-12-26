@@ -36,13 +36,19 @@ Ironstone Methods were created in real work with founders, executives, software 
 
 The sequence tells a story, but it is not a conveyor belt. Use one method. Combine several. Move backward when the evidence changes. The purpose is to leave the company more coherent, more capable and better able to act.
 
+<div id="h.vcjf1jmqe59s" class="legacy-anchor"></div>
+
 ## Which method fits the decision?
 
 Begin with the Creation Model when the work needs an idea and a way to develop it. Use the Critical Cube to examine a difficult question from more than one point of view, and the Bullshit Compass to challenge language that has become detached from meaning. The Market Map Method helps explain how a market can be entered. BoB and the Startup Pitch Canvas reconnect the proposition to business choices and evidence. Agile Experimentation and NFR Patterns help turn decisions into tested change. NeoCRM and NeoLibrary explore how relationships and knowledge can remain usable as the work develops.
 
 The status matters. Some methods have practical guides; others are evolving summaries, RFCs or active experiments. Choose the method for the problem, and judge the result by what it helps people understand or do.
 
+<div id="h.h6yk3yuufo4e" class="legacy-anchor"></div>
+
 ## 1. Initiate the transformation
+
+<div id="h.x98uj65iyt3d" class="legacy-anchor"></div>
 
 ### The Ironstone Creation Model
 
@@ -52,15 +58,21 @@ Eight intrinsic energies can work in parallel: IDEATE, THINK, MAKE, DO, JUDGE, D
 
 Status: working specification v2.0.2; its broader hypotheses remain open to testing. [Read the Creation Model guide](creation-model/).
 
+<div id="h.8o9qcjef218c" class="legacy-anchor"></div>
+
 ## 2. Diagnose reality
 
 A company cannot change until it can see what it is actually dealing with.
+
+<div id="h.m4n5road2z7q" class="legacy-anchor"></div>
 
 ### Ironstone Critical Cube
 
 A difficult question has more than one face. Critical Cube v1.5 examines it through six aspects: 5 Ws, 5 Whys, 5 Hows, 5 Whens, 5 Wise and 5 Weirds. SWOT checks each aspect. Use it to expose assumptions, compare alternatives and decide what needs evidence before committing to an answer.
 
 [Read Critical Cube v1.5, its prompt and worked example](ironstone-critical-thinking-cube/). The [earlier guide](../../insights/field-notes-essays/critical-cube-earlier-guide/) remains in Field Notes & Essays.
+
+<div id="h.fdutxoyf0pt" class="legacy-anchor"></div>
 
 ### The Bullshit Compass
 
@@ -70,7 +82,11 @@ The Bullshit Compass is the umbrella method. Fingerprint Spider traces patterns,
 
 Status: experimental, RFC-based method. [Inspect the active Bullshit Compass repository](https://github.com/Ironstone-Advisory/bullshit-compass-v2), including its calibration limits. The [earlier version](https://github.com/Ironstone-Advisory/BullshitCompass) remains available.
 
+<div id="h.3q5h63inss83" class="legacy-anchor"></div>
+
 ## 3. Understand the market
+
+<div id="h.u86mo1rz3c6p" class="legacy-anchor"></div>
 
 ### Ironstone Market Map Method
 
@@ -84,7 +100,11 @@ The final question is always useful: what did we learn about how this market wor
 
 Status: method guide available. Read the [Market Map Method, starting prompt and Marketing Mapper illustration](market-map-method/). Marketing Mapper remains a developed idea, not a finished commercial product.
 
+<div id="h.fbwyp2gnj998" class="legacy-anchor"></div>
+
 ## 4. Make the business coherent
+
+<div id="h.s9oa5zmpwwjf" class="legacy-anchor"></div>
 
 ### BoB, the Boring Old Business Plan
 
@@ -96,6 +116,8 @@ It is boring in the same way foundations are boring. You notice when they are mi
 
 Status: summary available; detailed guide in preparation.
 
+<div id="h.xji36kptafhp" class="legacy-anchor"></div>
+
 ### Startup Pitch Canvas and Evidence Ladder
 
 A pitch is a connected set of claims about a business. If the claims do not connect, the story does not become true because the slides look good.
@@ -106,7 +128,11 @@ The Evidence Ladder runs from E0, assertion, to E4, repeated result. Confidence 
 
 Status: summary available; detailed guide in preparation.
 
+<div id="h.1hvv8njpea3y" class="legacy-anchor"></div>
+
 ## 5. Turn decisions into change
+
+<div id="h.rsjnn68pf7cq" class="legacy-anchor"></div>
 
 ### Agile Experimentation Method
 
@@ -115,6 +141,8 @@ When a claim matters and the evidence is weak, stop polishing the argument. Desi
 The purpose of the experiment is not to prove that the team was right. It is to leave the team less wrong.
 
 [Read the Agile Experimentation Method](../../insights/software-and-agile-experimentation/)
+
+<div id="h.jg55t077y3vt" class="legacy-anchor"></div>
 
 ### NFR Patterns and the Abilities
 
@@ -126,7 +154,11 @@ These are patterns for how we build and how we work. The collection stays alive 
 
 [Explore NFR patterns and abilities](../../insights/nfr-patterns/)
 
+<div id="h.wpw56p1w6h2h" class="legacy-anchor"></div>
+
 ## 6. Make the capability last
+
+<div id="h.8x0oqt9l5s6s" class="legacy-anchor"></div>
 
 ### NeoCRM
 
@@ -135,6 +167,8 @@ Traditional CRM starts with records, fields, forms and screens. NeoCRM starts wi
 It is a method and reference architecture for agentic systems for relationship management. The semantic model belongs to NeoCRM. Storage remains replaceable. Facts remain distinguishable from observations, hypotheses and recommendations. Agents work within explicit authority, provenance and human accountability.
 
 Status: active experiment and reference architecture, not a complete production system. [Read the NeoCRM repository and its current evidence boundaries](https://github.com/Ironstone-Advisory/neocrm).
+
+<div id="h.l4brl8z750nj" class="legacy-anchor"></div>
 
 ### NeoLibrary
 
@@ -146,6 +180,8 @@ Ironstone Brain is the business instance. Its scaffolding, archive and indexing 
 
 [Read about NeoLibrary](../../insights/neolibrary/)
 
+<div id="h.uql0rskmmoop" class="legacy-anchor"></div>
+
 ## Three rules behind the methods
 
 If strangers can see it, it is production.
@@ -155,6 +191,8 @@ Entropy is a diagnostic, not an excuse.
 Simplicity is clarity earned, not convenience taken.
 
 The work should explain itself to the people who have to live with it.
+
+<div id="h.f70so8pba96h" class="legacy-anchor"></div>
 
 ## Which method do you need?
 
@@ -166,6 +204,6 @@ Some guides are still being prepared. [Read why we make the wait useful](../../w
 
 [How our four practices connect](../how-we-work/)
 
-<figure class="img-pending" role="img" aria-label="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder."><span>Image not yet mirrored</span><em>Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdN_RamYfr2kFaK3bTDpCDzRXb3ad9fYW-prz6t6VfBLfnWsecdnCl4-IlrtvGX1w0oynUm_hzPR5jyPu7jTulKI09ly1A9THKAqopXrGDA3aN5cpx1o0f4puFjsyYhUrwLmNkSCxDszFb56t6vxyRrLbs3iH4B2_6rpV3ic2OgEMAiCb1ceHPUO00CeF_xREYu8n2BP0iBn4aw6r3YbrJw5ZFWBLMSQH-_gQ=w1280" alt="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder." loading="lazy" decoding="async"></figure>
 
 [Explore practices](https://www.google.com/url?q=https%3A%2F%2Fwww.ironstoneadvisory.com%2Fwhat-we-do%2Fhow-we-work&sa=D&sntz=1&usg=AOvVaw0_FL2yloC3bPOlD6RYn0XK)

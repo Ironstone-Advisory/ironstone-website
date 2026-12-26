@@ -29,7 +29,7 @@
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/ia-monogram.svg' | relative_url }}" alt="Ironstone Advisory IA monogram" width="40" height="40"><span>IA Prime</span></a>
   </header>
   <div class="hero {% if page.permalink == '/' %}hero-home{% endif %}">
-    <h1>{% if page.permalink == "/" %}Ironstone Advisory{% else %}{{ page.title }}{% endif %}</h1>
+    {% if page.body_h1 %}<p class="hero-title">{{ page.title }}</p>{% else %}<h1>{% if page.permalink == "/" %}Ironstone Advisory{% else %}{{ page.title }}{% endif %}</h1>{% endif %}
   </div>
   <main id="main" class="content">
     {{ content }}

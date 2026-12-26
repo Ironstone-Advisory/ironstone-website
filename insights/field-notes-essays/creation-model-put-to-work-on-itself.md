@@ -5,6 +5,7 @@ permalink: /insights/field-notes-essays/creation-model-put-to-work-on-itself/
 source_url: "https://www.ironstoneadvisory.com/insights/field-notes-essays/creation-model-put-to-work-on-itself"
 fetched_utc: "2026-12-26T21:14:54Z"
 render_with_liquid: false
+body_h1: true
 ---
 
 [Ironstone Advisory](../../../)

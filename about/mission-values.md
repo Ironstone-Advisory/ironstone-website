@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="img-pending" role="img" aria-label="Ironstone mission diagram connecting TIE outcomes to SAFE practices and Ironstone Methods."><span>Image not yet mirrored</span><em>Ironstone mission diagram connecting TIE outcomes to SAFE practices and Ironstone Methods.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeHNC9yj7jL6mKGqKbZeQQJf-9WszKcecIqOnq0clpBXi4vqCGqJ2IIgcLLyjJ6F0RuU0WMH6GIJnNHe_jgTNwZ2JS6QskDezOJPyNa6eeTedoYxQh0k428RFJwO6bovhUG-j51G6-JuQWEEIHQXkgCYMWFyu7-FNLsB1D_2lVyUzb1mY3jKAad8-25PLOUK289XiThW2WSYbX8Sel6N7pMjdUa2pf_LDlOBDq8=w1280" alt="Ironstone mission diagram connecting TIE outcomes to SAFE practices and Ironstone Methods." loading="lazy" decoding="async"></figure>
 
 ## MISSION STATEMENT
 

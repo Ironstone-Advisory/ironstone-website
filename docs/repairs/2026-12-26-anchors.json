@@ -1,0 +1,1010 @@
+[
+ {
+  "target": "/",
+  "fragment": "h.w9elztd6poj5",
+  "heading": "## Market Map: should we pilot with U.S. brokers?",
+  "method": "live-scroll",
+  "evidence": "live Google Site: link scrolled this heading under the fixed header",
+  "sources": "/ ./#h.w9elztd6poj5",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/work/",
+  "fragment": "h.gbmcn1ta9lmf",
+  "heading": "## Selected engagements",
+  "method": "live-scroll",
+  "evidence": "live Google Site: page scrolled to this heading (y about 161), same offset pattern as the other three; weaker evidence",
+  "sources": "/about/ ../work/#h.gbmcn1ta9lmf",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/about/about-rob/",
+  "fragment": "h.z1c0jyparca",
+  "heading": "## Some background",
+  "method": "live-scroll",
+  "evidence": "live Google Site: link scrolled this heading under the fixed header",
+  "sources": "/about/ about-rob/#h.z1c0jyparca",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.vcjf1jmqe59s",
+  "heading": "## Which method fits the decision?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Which method fits the decision?\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.vcjf1jmqe59s",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.h6yk3yuufo4e",
+  "heading": "## 1. Initiate the transformation",
+  "method": "exact-heading-text",
+  "evidence": "link text \"1. Initiate the transformation\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.h6yk3yuufo4e",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.x98uj65iyt3d",
+  "heading": "### The Ironstone Creation Model",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Ironstone Creation Model\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.x98uj65iyt3d",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.8o9qcjef218c",
+  "heading": "## 2. Diagnose reality",
+  "method": "exact-heading-text",
+  "evidence": "link text \"2. Diagnose reality\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.8o9qcjef218c",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.m4n5road2z7q",
+  "heading": "### Ironstone Critical Cube",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Ironstone Critical Cube\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.m4n5road2z7q",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.fdutxoyf0pt",
+  "heading": "### The Bullshit Compass",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Bullshit Compass\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.fdutxoyf0pt",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.3q5h63inss83",
+  "heading": "## 3. Understand the market",
+  "method": "exact-heading-text",
+  "evidence": "link text \"3. Understand the market\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.3q5h63inss83",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.u86mo1rz3c6p",
+  "heading": "### Ironstone Market Map Method",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Ironstone Market Map Method\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.u86mo1rz3c6p",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.fbwyp2gnj998",
+  "heading": "## 4. Make the business coherent",
+  "method": "exact-heading-text",
+  "evidence": "link text \"4. Make the business coherent\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.fbwyp2gnj998",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.s9oa5zmpwwjf",
+  "heading": "### BoB, the Boring Old Business Plan",
+  "method": "exact-heading-text",
+  "evidence": "link text \"BoB, the Boring Old Business Plan\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.s9oa5zmpwwjf",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.xji36kptafhp",
+  "heading": "### Startup Pitch Canvas and Evidence Ladder",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Startup Pitch Canvas and Evidence Ladder\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.xji36kptafhp",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.1hvv8njpea3y",
+  "heading": "## 5. Turn decisions into change",
+  "method": "exact-heading-text",
+  "evidence": "link text \"5. Turn decisions into change\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.1hvv8njpea3y",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.rsjnn68pf7cq",
+  "heading": "### Agile Experimentation Method",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Agile Experimentation Method\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.rsjnn68pf7cq",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.jg55t077y3vt",
+  "heading": "### NFR Patterns and the Abilities",
+  "method": "exact-heading-text",
+  "evidence": "link text \"NFR Patterns and the Abilities\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.jg55t077y3vt",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.wpw56p1w6h2h",
+  "heading": "## 6. Make the capability last",
+  "method": "exact-heading-text",
+  "evidence": "link text \"6. Make the capability last\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.wpw56p1w6h2h",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.8x0oqt9l5s6s",
+  "heading": "### NeoCRM",
+  "method": "exact-heading-text",
+  "evidence": "link text \"NeoCRM\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.8x0oqt9l5s6s",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.l4brl8z750nj",
+  "heading": "### NeoLibrary",
+  "method": "exact-heading-text",
+  "evidence": "link text \"NeoLibrary\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.l4brl8z750nj",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.uql0rskmmoop",
+  "heading": "## Three rules behind the methods",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Three rules behind the methods\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.uql0rskmmoop",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/what-we-do/ironstone-methods/",
+  "fragment": "h.f70so8pba96h",
+  "heading": "## Which method do you need?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Which method do you need?\" equals the heading text",
+  "sources": "/what-we-do/ironstone-methods/ ./#h.f70so8pba96h",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.d4hvqdw3rt50",
+  "heading": "## Weekly editions",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Weekly editions\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.d4hvqdw3rt50",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.fbwsg6pbxksy",
+  "heading": "## [December 25, 2026: Permission to act](2026-12-25/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"December 25, 2026: Permission to act\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.fbwsg6pbxksy",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.11cccyat7gpb",
+  "heading": "## [December 19, 2026: The agents are coming for your desktop. Or are they coming for you?](2026-12-19/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"December 19, 2026: The agents are coming for your desktop. Or are they coming for you?\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.11cccyat7gpb",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.7zhwq2cpmp7p",
+  "heading": "## [December 18, 2026: What happened to the hour we saved?](2026-12-18/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"December 18, 2026: What happened to the hour we saved?\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.7zhwq2cpmp7p",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.v3477hthm8us",
+  "heading": "## [December 11, 2026: Consulting’s next transformation](2026-12-11/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"December 11, 2026: Consulting’s next transformation\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.v3477hthm8us",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.sgffnetup3b3",
+  "heading": "## [December 4, 2026: Who pays for the work after the demo?](2026-12-04/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"December 4, 2026: Who pays for the work after the demo?\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.sgffnetup3b3",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.3l24bgwiubzn",
+  "heading": "## [November 27, 2026: Black Friday special](2026-11-27-black-friday-special/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 27, 2026: Black Friday special\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.3l24bgwiubzn",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.mqrveteso89m",
+  "heading": "## [November 27, 2026: The bill for delegation](2026-11-27/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 27, 2026: The bill for delegation\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.mqrveteso89m",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.83towl6y0fbq",
+  "heading": "## [November 20, 2026: From capability to control](2026-11-20/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 20, 2026: From capability to control\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.83towl6y0fbq",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.isi77hcb7s9j",
+  "heading": "## [November 13, 2026: Trust, permission and the cost of getting it wrong](2026-11-13/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 13, 2026: Trust, permission and the cost of getting it wrong\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.isi77hcb7s9j",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.a7cl16hoczf5",
+  "heading": "## [November 6, 2026: AI stocks, election shock and what to do next](2026-11-06/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 6, 2026: AI stocks, election shock and what to do next\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.a7cl16hoczf5",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.n2preuubzkkk",
+  "heading": "## [October 30, 2026: Who carries the risk?](2026-10-30/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"October 30, 2026: Who carries the risk?\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.n2preuubzkkk",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.czzc5ct7riea",
+  "heading": "## [October 23, 2026: The work between capability and value](2026-10-23/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"October 23, 2026: The work between capability and value\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.czzc5ct7riea",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.fgrmu367lrzc",
+  "heading": "## [October 12 to 16, 2026: AI meets the world outside the model](2026-10-16/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"October 12 to 16, 2026: AI meets the world outside the model\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.fgrmu367lrzc",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.vobyfyg45jm8",
+  "heading": "## [October 5 to 11, 2026: shared meaning, named authority and insurable boundaries](2026-10-11/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"October 5 to 11, 2026: shared meaning, named authority and insurable boundaries\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.vobyfyg45jm8",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.t3mfv6uv0uuy",
+  "heading": "## Earlier signal notes",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Earlier signal notes\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.t3mfv6uv0uuy",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.b5n10kxn6brv",
+  "heading": "## Small Models and Decision APIs",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Small Models and Decision APIs\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.b5n10kxn6brv",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.wnbzdrm3fb65",
+  "heading": "### Separate Four Jobs",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Separate Four Jobs\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.wnbzdrm3fb65",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.x22qk4h9yog8",
+  "heading": "## AI and Canada's Life-Insurance Coverage Gap",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI and Canada's Life-Insurance Coverage Gap\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.x22qk4h9yog8",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.u9bzzk56a63",
+  "heading": "### Follow The Gap To Its Cause",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Follow The Gap To Its Cause\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.u9bzzk56a63",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.z8y6ykw3wuys",
+  "heading": "## Straight-Through E&S Underwriting",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Straight-Through E&S Underwriting\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.z8y6ykw3wuys",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.6zqatpxozu3z",
+  "heading": "### Define The Autonomy Ladder",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Define The Autonomy Ladder\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.6zqatpxozu3z",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.gnqp0ak1zxb0",
+  "heading": "## Frontier Models Inside Regulated Core Systems",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Frontier Models Inside Regulated Core Systems\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.gnqp0ak1zxb0",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/",
+  "fragment": "h.efbum4zb3yxw",
+  "heading": "### Rehearse The Dependency",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Rehearse The Dependency\" equals the heading text",
+  "sources": "/insights/weekly-signal-archive/ ./#h.efbum4zb3yxw",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.ll4uuio70ix2",
+  "heading": "## Books are knowledge machines",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Books are knowledge machines\" equals the heading text",
+  "sources": "/insights/books/ ./#h.ll4uuio70ix2",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.yjhxpl248b6d",
+  "heading": "## 30 books, six lenses",
+  "method": "exact-heading-text",
+  "evidence": "link text \"30 books, six lenses\" equals the heading text",
+  "sources": "/insights/books/ ./#h.yjhxpl248b6d",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.r3qzqsy6upl7",
+  "heading": "## Thinking & Judgment",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Thinking & Judgment\" equals the heading text",
+  "sources": "/insights/books/ ./#h.r3qzqsy6upl7",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.7v88e1f771r",
+  "heading": "## Systems & Complexity",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Systems & Complexity\" equals the heading text",
+  "sources": "/insights/books/ ./#h.7v88e1f771r",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.2nqgmgyahx2x",
+  "heading": "## Software & Architecture",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Software & Architecture\" equals the heading text",
+  "sources": "/insights/books/ ./#h.2nqgmgyahx2x",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.5fh9g8ak0gfx",
+  "heading": "## AI & the Future",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI & the Future\" equals the heading text",
+  "sources": "/insights/books/ ./#h.5fh9g8ak0gfx",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.1fyxab5i9gtv",
+  "heading": "## Change & Execution",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Change & Execution\" equals the heading text",
+  "sources": "/insights/books/ ./#h.1fyxab5i9gtv",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.n8mzht1javpu",
+  "heading": "## Lives, Society & Imagination",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Lives, Society & Imagination\" equals the heading text",
+  "sources": "/insights/books/ ./#h.n8mzht1javpu",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/books/",
+  "fragment": "h.ih1mwgvgtap1",
+  "heading": "## Book cover gallery",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Book cover gallery\" equals the heading text",
+  "sources": "/insights/books/ ./#h.ih1mwgvgtap1",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/weekly-signal-archive/2026-11-13/",
+  "fragment": "h.wedympck5s9f",
+  "heading": "## When Trust Becomes the Attack Surface",
+  "method": "live-scroll",
+  "evidence": "live Google Site: link scrolled this heading under the fixed header",
+  "sources": "/insights/field-notes-essays/ ../weekly-signal-archive/2026-11-13/#h.wedympck5s9f",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.3mnyv6d6h7ud",
+  "heading": "## The work of thinking in the age of agents",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The work of thinking in the age of agents\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.3mnyv6d6h7ud",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.gcgbik3iabcw",
+  "heading": "## A model of creation, put to work on itself",
+  "method": "exact-heading-text",
+  "evidence": "link text \"A model of creation, put to work on itself\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.gcgbik3iabcw",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ffti16gyhkvq",
+  "heading": "## How much of the work can you own with AI?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"How much of the work can you own with AI?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ffti16gyhkvq",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.8ksw23vhf8c0",
+  "heading": "## How do you compete against unlimited tokens?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"How do you compete against unlimited tokens?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.8ksw23vhf8c0",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.kpwe37b668rr",
+  "heading": "## Test your games. Test your taste.",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Test your games. Test your taste.\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.kpwe37b668rr",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.7stvd5xzyo08",
+  "heading": "## You got better at AI. Did the company?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"You got better at AI. Did the company?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.7stvd5xzyo08",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.8uqfplx6n6n7",
+  "heading": "## The co-founder question runs both ways.",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The co-founder question runs both ways.\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.8uqfplx6n6n7",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.5fcv26u4znzn",
+  "heading": "## Would You Fire the AI That Kept the Peace?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Would You Fire the AI That Kept the Peace?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.5fcv26u4znzn",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ifdh28wzdtaa",
+  "heading": "## AI cyber risk: put the assessment to work",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI cyber risk: put the assessment to work\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ifdh28wzdtaa",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.g1ih3k602hqe",
+  "heading": "## Marketing in 2031 and the Poppy Test",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Marketing in 2031 and the Poppy Test\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.g1ih3k602hqe",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.a1au40hou111",
+  "heading": "## November 14, 2026 · Special Field Note",
+  "method": "exact-heading-text",
+  "evidence": "link text \"November 14, 2026 · Special Field Note\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.a1au40hou111",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.s0p6afvo3f9j",
+  "heading": "## When Trust Becomes the Attack Surface",
+  "method": "exact-heading-text",
+  "evidence": "link text \"When Trust Becomes the Attack Surface\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.s0p6afvo3f9j",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.2tijeutbx81y",
+  "heading": "## Only Agents Can Close the Loop",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Only Agents Can Close the Loop\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.2tijeutbx81y",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.6pi99ym51u9y",
+  "heading": "## More from the archive",
+  "method": "exact-heading-text",
+  "evidence": "link text \"More from the archive\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.6pi99ym51u9y",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.qcwrdbb1stj8",
+  "heading": "## Choose a question",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Choose a question\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.qcwrdbb1stj8",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.lf8xulk7dvs1",
+  "heading": "## [A Bookshelf, a Dataset and the Design of NeoLibrary](bookshelf-dataset-neolibrary/)",
+  "method": "exact-heading-text",
+  "evidence": "link text \"A Bookshelf, a Dataset and the Design of NeoLibrary\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.lf8xulk7dvs1",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ip94iof6z6al",
+  "heading": "## Critical Cube",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Critical Cube\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ip94iof6z6al",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.841rt34g6tym",
+  "heading": "## When the Customer Sends an Agent",
+  "method": "exact-heading-text",
+  "evidence": "link text \"When the Customer Sends an Agent\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.841rt34g6tym",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.kre2j08i5r8d",
+  "heading": "### Build For The Agent At The Door",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Build For The Agent At The Door\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.kre2j08i5r8d",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.kd7dke1jqs6w",
+  "heading": "## What Happens to Simple SaaS Tools?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"What Happens to Simple SaaS Tools?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.kd7dke1jqs6w",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.krw7jwadq52",
+  "heading": "### Two Questions For Every SaaS Product",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Two Questions For Every SaaS Product\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.krw7jwadq52",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.3pozrhsa2bkg",
+  "heading": "## How Will We Work Together and Apart?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"How Will We Work Together and Apart?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.3pozrhsa2bkg",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.11cpc02kyjw9",
+  "heading": "### Follow One Piece Of Work End To End",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Follow One Piece Of Work End To End\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.11cpc02kyjw9",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.milxt7rpcjkt",
+  "heading": "## Every AI Decision Has an Expiry Date",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Every AI Decision Has an Expiry Date\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.milxt7rpcjkt",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.t415x0pgq6ia",
+  "heading": "### The Monday-Morning Move",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Monday-Morning Move\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.t415x0pgq6ia",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.hp786mahd98k",
+  "heading": "## The Triage Tax: Decision APIs in Insurance",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Triage Tax: Decision APIs in Insurance\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.hp786mahd98k",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ifqmsbfn2w2e",
+  "heading": "### A Safe First Experiment",
+  "method": "exact-heading-text",
+  "evidence": "link text \"A Safe First Experiment\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ifqmsbfn2w2e",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.e5j01ois5brc",
+  "heading": "## Embrace, Use, Extend, Support and Amplify",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Embrace, Use, Extend, Support and Amplify\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.e5j01ois5brc",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.z1bgg5s37lkw",
+  "heading": "### Try The Five-Verb Review",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Try The Five-Verb Review\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.z1bgg5s37lkw",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.7mfh4npoo4l3",
+  "heading": "## AI Can Save Time Without Improving Decisions",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI Can Save Time Without Improving Decisions\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.7mfh4npoo4l3",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.oc4ll77kawbd",
+  "heading": "### What I Would Measure",
+  "method": "exact-heading-text",
+  "evidence": "link text \"What I Would Measure\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.oc4ll77kawbd",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.bxakl1l8c1bq",
+  "heading": "## AI Memory Should Support Learning and Unlearning",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI Memory Should Support Learning and Unlearning\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.bxakl1l8c1bq",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.gcb7herwphah",
+  "heading": "### Keep, Remove, Relearn",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Keep, Remove, Relearn\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.gcb7herwphah",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.wqngkz3i9zcf",
+  "heading": "## Is Your Brand Recommended by AI?",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Is Your Brand Recommended by AI?\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.wqngkz3i9zcf",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.idewws6uhlmo",
+  "heading": "### Run A Twenty-Question Visibility Test",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Run A Twenty-Question Visibility Test\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.idewws6uhlmo",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.krr7vxqprqtb",
+  "heading": "## Hybrid Work Is Role-Dependent System Design",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Hybrid Work Is Role-Dependent System Design\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.krr7vxqprqtb",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.o8bnkub913i7",
+  "heading": "### Design The Week From The Work Backward",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Design The Week From The Work Backward\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.o8bnkub913i7",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.atd4cyx5sdsr",
+  "heading": "## AI Governance Must Become an Operating System",
+  "method": "exact-heading-text",
+  "evidence": "link text \"AI Governance Must Become an Operating System\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.atd4cyx5sdsr",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.t1leg8cgadrc",
+  "heading": "### Turn One Principle Into Machinery",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Turn One Principle Into Machinery\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.t1leg8cgadrc",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ii7xqrpme2hz",
+  "heading": "## The Structure Around the Model Is the Product",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Structure Around the Model Is the Product\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ii7xqrpme2hz",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.amek1b2yi1n4",
+  "heading": "### Remove The Model Name From The Diagram",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Remove The Model Name From The Diagram\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.amek1b2yi1n4",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.e8l2h4b1plii",
+  "heading": "## Make Work Ready for Humans",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Make Work Ready for Humans\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.e8l2h4b1plii",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.a2k1mmlfdngz",
+  "heading": "### Define “Decision-Ready” Before Automating",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Define “Decision-Ready” Before Automating\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.a2k1mmlfdngz",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ys71vv8t5nf5",
+  "heading": "## Applied AI Is Becoming Visible in Insurer Results",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Applied AI Is Becoming Visible in Insurer Results\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ys71vv8t5nf5",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.4sq3nvo6azan",
+  "heading": "### Put The Portfolio On A CFO-Readable Page",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Put The Portfolio On A CFO-Readable Page\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.4sq3nvo6azan",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.70oesv87gd9",
+  "heading": "## Judgment, Empathy and Critical Thinking Remain Human Advantages",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Judgment, Empathy and Critical Thinking Remain Human Advantages\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.70oesv87gd9",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.ms3igh2qw3jg",
+  "heading": "### Put People Where Consequence Meets Ambiguity",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Put People Where Consequence Meets Ambiguity\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.ms3igh2qw3jg",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.8leg6ng0vpi2",
+  "heading": "## Supervision Without Rules",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Supervision Without Rules\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.8leg6ng0vpi2",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.rjj4oasxjhmg",
+  "heading": "### What A Board Should Ask For",
+  "method": "exact-heading-text",
+  "evidence": "link text \"What A Board Should Ask For\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.rjj4oasxjhmg",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.kia56h8sk2re",
+  "heading": "## From Excel Model to Governed API",
+  "method": "exact-heading-text",
+  "evidence": "link text \"From Excel Model to Governed API\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.kia56h8sk2re",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.h0y2w2ll7qp7",
+  "heading": "### Modernize In This Order",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Modernize In This Order\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.h0y2w2ll7qp7",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.v2cxlmq6p0w9",
+  "heading": "## The Business as a Big Set of Functional Spreadsheets",
+  "method": "exact-heading-text",
+  "evidence": "link text \"The Business as a Big Set of Functional Spreadsheets\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.v2cxlmq6p0w9",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.5vmdj4y2gj17",
+  "heading": "### Start With The Consequential Workbook",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Start With The Consequential Workbook\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.5vmdj4y2gj17",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.w67lzfhnogl8",
+  "heading": "## RAG Beyond the Demo",
+  "method": "exact-heading-text",
+  "evidence": "link text \"RAG Beyond the Demo\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.w67lzfhnogl8",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.tg0k26j991aa",
+  "heading": "### Build The Benchmark Before The Chatbot",
+  "method": "exact-heading-text",
+  "evidence": "link text \"Build The Benchmark Before The Chatbot\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.tg0k26j991aa",
+  "disposition": "alias added"
+ },
+ {
+  "target": "/insights/field-notes-essays/",
+  "fragment": "h.633am0h2a74s",
+  "heading": "## About this collection",
+  "method": "exact-heading-text",
+  "evidence": "link text \"About this collection\" equals the heading text",
+  "sources": "/insights/field-notes-essays/ ./#h.633am0h2a74s",
+  "disposition": "alias added"
+ }
+]

@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="img-pending" role="img" aria-label="Shoppers enter a store during a Black Friday sale on November 28, 2013. Archival context, not Rob’s experiment or a 2026 event."><span>Image not yet mirrored</span><em>Shoppers enter a store during a Black Friday sale on November 28, 2013. Archival context, not Rob’s experiment or a 2026 event.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdFl4AHVIeyOtoselZtLxSXznyOyY_2SwgVfV0nrkPPGdXcbCev4bioFojtLtAcVeXtamvutYw5cb3ngwOjYKgx6bRoG3u2Z8qYBbAnS82ahz88E5ZkMFwmc8A3ggJjkAYmtcnh0pqldUinweK-ZDRqxVPgVOTLX5FfvvDRWsLQAOkRruWr-l0fOO452Iw3gQw91QY0xdIHzV7Kk9SXj3qpkir12AWifbP1_sibY0I=w1280" alt="Shoppers enter a store during a Black Friday sale on November 28, 2013. Archival context, not Rob’s experiment or a 2026 event." loading="lazy" decoding="async"></figure>
 
 Photo: [Powhusku · CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Black_Friday_by_Powhusku.jpg) · November 28, 2013. Archival shopping photograph; display crop.
 
@@ -42,9 +42,9 @@ For this Black Friday, the most useful thing I said to the machines wasn’t the
 
 Developed with AI assistance, using the shopping log and my notes from the experiment.
 
-<figure class="img-pending" role="img" aria-label="Five agents research and verify offers in a shared evidence record. Rob judges the shortlist and changes the brief. Agents have no purchase authority. The experiment did not measure savings."><span>Image not yet mirrored</span><em>Five agents research and verify offers in a shared evidence record. Rob judges the shortlist and changes the brief. Agents have no purchase authority. The experiment did not measure savings.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcAHOoiKKQtJ6-UrIrFFyKIohYZdl-ugDHXzZdTLqEZsmGsDp9WKn35cN6l3Eo7Ww7q_gfAttIL6zBzt53XXqi3pF73AMmjCiOpdulhccnij7RK4enDwiTvL4ggpQ86qfBSMf5krQ-7c2kEiC-0G55u9fri9U2WyOdC6ohdUCYDc_MLUcxzVb02thsnsbgqY9FJqbCB98GwVa_r4iCBv5nTT96Gvbm6msohi_k4=w1280" alt="Five agents research and verify offers in a shared evidence record. Rob judges the shortlist and changes the brief. Agents have no purchase authority. The experiment did not measure savings." loading="lazy" decoding="async"></figure>
 
-<figure class="img-pending" role="img" aria-label="Three finds from Rob’s Black Friday experiment: three historical prints for C$10 with Fort York pickup, an unexpected pocket saxophone, and three meteorite pieces for C$5 with shipping starting at C$15. Prices checked November 27, 2026."><span>Image not yet mirrored</span><em>Three finds from Rob’s Black Friday experiment: three historical prints for C$10 with Fort York pickup, an unexpected pocket saxophone, and three meteorite pieces for C$5 with shipping starting at C$15. Prices checked November 27, 2026.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfVX-Nl1DwqBT7CW4IuJe1qteT0z9cILL5n5KbYnmRx1SbdPKaJCo18Lu4mV95S9RfJjX28-oWcJL3iBQeuHSlrdDLrl-73xkcRfcb9A-lxYKFrSnl1uZgSIjqqk5Iu-LmEAw3AkeNsv-NAyMAmQZMFmb57zSIwnnmbR5TGU8dT6-RA3_4zsz3OP2q7HFNMFJlmDrspKI3IsWZKEIIofyAQkW_H_6HQmmTMUlbW=w1280" alt="Three finds from Rob’s Black Friday experiment: three historical prints for C$10 with Fort York pickup, an unexpected pocket saxophone, and three meteorite pieces for C$5 with shipping starting at C$15. Prices checked November 27, 2026." loading="lazy" decoding="async"></figure>
 
 Graphic: Ironstone Advisory. Sources: [prints](https://cityoftoronto.myshopify.com/products/the-queens-rangers-prints) · [pocket saxophone](https://www.long-mcquade.com/promo/4027/black-friday-test-page.html?DepartmentsID=1644) · [meteorites](https://www.rocksandgemscanada.com/products/meteorite-campo-del-cielo-specimen) · [shipping](https://www.rocksandgemscanada.com/pages/shipping-rates).
 
@@ -82,7 +82,7 @@ For a business, keep separate counts. Where did the visitor come from? Did an or
 
 [AP’s Black Friday reporting](https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433) · [Adobe’s forecast and methodology](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
 
-<figure class="img-pending" role="img" aria-label="Adobe figures reported by AP on November 27, 2026 at 8:01 p.m. EST: US$7.1 billion Thanksgiving actual, US$9.7 billion Black Friday partial through 6:30 p.m., and US$13 to 13.4 billion forecast. Not a final Black Friday result. AI referral visits are not purchases executed by agents."><span>Image not yet mirrored</span><em>Adobe figures reported by AP on November 27, 2026 at 8:01 p.m. EST: US$7.1 billion Thanksgiving actual, US$9.7 billion Black Friday partial through 6:30 p.m., and US$13 to 13.4 billion forecast. Not a final Black Friday result. AI referral visits are not purchases executed by agents.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfyYSYKybxDkd9pY1v5gUU2Yh7gOW37nQby3bUXRxwy61io7UhujQWXnS3Q4SseJVKJ4uhOPTDUrz6k9IzwAQmABnLpMaz56QjVUi_ZTUml-ZWG3wlv5KB8rUTepCy1qQArM8TiPVOXoxG6G_Zqmio9j5NrvT28f49ekYwyScLUAOEbuyGqElygmoO4X01f9N4dFES6MNQav9rZmwiDds6yB0-nsIxZaQgGi9yXm7g=w1280" alt="Adobe figures reported by AP on November 27, 2026 at 8:01 p.m. EST: US$7.1 billion Thanksgiving actual, US$9.7 billion Black Friday partial through 6:30 p.m., and US$13 to 13.4 billion forecast. Not a final Black Friday result. AI referral visits are not purchases executed by agents." loading="lazy" decoding="async"></figure>
 
 Graphic: Ironstone Advisory. [Source: Adobe figures reported by AP, November 27, 8:01 p.m. EST](https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433).
 
