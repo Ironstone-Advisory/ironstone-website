@@ -26,3 +26,7 @@ This section adds to the notes above and does not replace them. The repair is de
 - **In-page links:** in the local build, each of the 112 Google Sites links of the form `#h.…` now has a matching anchor before its heading: 108 matched by heading text and 4 by a live scroll check, one of those on weaker evidence.
 - **Titles:** the ten pages that showed their title twice now have one H1.
 - **`/home`:** in the local build, the old Google Sites home address leads to the mirror's home page.
+
+## Correction, 2026-12-26 (later)
+
+The image line in the repair section above overstated the result. After merge, most Google-hosted image addresses returned errors. The correction in [docs/repairs/2026-12-26-image-fix.md](docs/repairs/2026-12-26-image-fix.md) leaves 37 images linked (34 on Wikimedia Commons, 3 on Google's host, each tested) and 28 placeholders.

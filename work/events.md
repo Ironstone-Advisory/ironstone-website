@@ -12,7 +12,7 @@ render_with_liquid: false
 
 ## Past Castiles gatherings are kept here as a record, including their original pictures.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfXe7z4q1B7j4ek6P3QljBjiFpiLd7E8tdtJocEcWgfEWA8hh88WFa5zxp0gIty7abqdKs09UJ8PfrfDQizdF38N3jsEcpQEf5C1rm3BV9csahFF-vTqW5iDX8t1d1VXGZ7UYYFcZYucVpcIHC4znSM7sbBo1bWx7PvZa1dxTrdXsAY8tth9qqD3dyQpCNWArpHLhBHI5QIgU5ZDIAjAcOgGR-qykPsYpIoknLm9tU=w1280" alt="Street-art mural of a seated, masked figure working with a hand tool beside a small box, with an American flag in the background." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Street-art mural of a seated, masked figure working with a hand tool beside a small box, with an American flag in the background."><span>Image not yet mirrored</span><em>Street-art mural of a seated, masked figure working with a hand tool beside a small box, with an American flag in the background.</em></figure>
 
 Photo: [Rob Tyrie](../../licensing-and-attribution/)
 
@@ -26,7 +26,7 @@ Dress: You be you
 
 Agenda: Face to Face Connection
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfadLwe_HNolkVn8Cu2IkVzgJpsWT7Ap-gHilruawMvpiTUYuF6DwENY9QrRTtHyFkSxtZIOllHF9xKoHQcwnHQGqu93Btzq2Y9LTFx1sXEFiDzmTi0RrKq2MNg5Ayar-MGDXiFdNfDX7sDZnf7pbibPy0nxOQRGw8vyD9tDv9_Ozc0EMRnErUCFi09KjKV_idB73QEgLvzyMA-UkrEw17nsaA16QyQL2TxIMnV=w1280" alt="Copper brewing tanks, pipes and gauges inside Mascot Brew Pub in Toronto." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Copper brewing tanks, pipes and gauges inside Mascot Brew Pub in Toronto."><span>Image not yet mirrored</span><em>Copper brewing tanks, pipes and gauges inside Mascot Brew Pub in Toronto.</em></figure>
 
 Image: [Mascot Brew Pub](../../licensing-and-attribution/)
 

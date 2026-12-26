@@ -14,7 +14,7 @@ The full collection now lives under What We Do. This earlier page remains availa
 
 The earlier methods diagram below is retained as part of the site's history.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdmZpgPt5RwzNBDezPtbJCk-KJDz0-GgdkjoBSD_CFLbM4PilyvqGpnN3tfv9Ze20jcwrf2IhLvtRyPE1Kzz7jDJ6jRvVF0cM2z-S3WqRxuLUlgulNLYLYnih60SmM1MtHvn-nWWvx2_UCDPRt9OUwqltIvO1rOJ0aVRwCpcm7hskznDS7z_X49jo3P9IrROlh121DW0rbWt6xhMj8ZW3ESAFbKQta5LNXPOa_fRo0=w1280" alt="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder."><span>Image not yet mirrored</span><em>Ironstone Methods map showing agile experimentation, NFR patterns and abilities, and the evidence ladder.</em></figure>
 
 ## Start with the question
 

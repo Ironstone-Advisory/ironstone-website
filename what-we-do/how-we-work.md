@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcNgMXOz_JyYbjDBCC0cfgK5tXmFA2I5sllc_W-VWC_VIn4newvUnu4xLxMtPQYXFPXUOf_Ei-wA5VEfLyPdmF6V3MsdS-r6hkknSyjfKwZym0Pj-gU9BhhOUPtIUX2rSJP2UqmtlgyXQCjqvMRBJcEs-UHJPV3CuLj0YS1A6_ZPpxxQq_cQbqJpbhM_DgtT3B3xsgUZQKTcXlfIlVgcpcRG3PpQe80_W5ApySr=w1280" alt="AI-generated illustration of a sunlit wooden desk with a book, laptop, smartphone and cup of coffee." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="AI-generated illustration of a sunlit wooden desk with a book, laptop, smartphone and cup of coffee."><span>Image not yet mirrored</span><em>AI-generated illustration of a sunlit wooden desk with a book, laptop, smartphone and cup of coffee.</em></figure>
 
 Illustration: [Ironstone Advisory · AI-generated](../../licensing-and-attribution/)
 
@@ -22,7 +22,7 @@ Architecture connects how the business works to how its software works. Security
 
 ## Architecture
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcIFltrLetocb7n0Ty-aO5x3Gxh2FjxbBQpFWpDjPqKz5oe16-QP87igWkld7TJUcBjnUvTi167sj_9Rc0eq5jXGm07rQ-WKxWBCO8CjRTDzD3zhLWVCt-PZpYf0Voifb_yhAn58Q8CEUi_Etkq5OcDnis5aSM6J05_xY0wZqyEp6ayE9FWLnuXZKc1AkPUl45wf6UHsUb9SIsgBgUO86B5t-AvhDoURa57ap2i9Mc=w1280" alt="Architecture practice map. Business architecture leads to software architecture, commercial architecture and a funded product in market. Services include operating models, product and AI architecture, modernization, technical due diligence, positioning, sales and launch." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Architecture practice map. Business architecture leads to software architecture, commercial architecture and a funded product in market. Services include operating models, product and AI architecture, modernization, technical due diligence, positioning, sales and launch."><span>Image not yet mirrored</span><em>Architecture practice map. Business architecture leads to software architecture, commercial architecture and a funded product in market. Services include operating models, product and AI architecture, modernization, technical due diligence, positioning, sales and launch.</em></figure>
 
 ## Agentic systems
 
@@ -38,7 +38,7 @@ We work as a trusted delivery partner, close enough to make difficult decisions 
 
 ## Security
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdFSgKhSq0U2Tk_UsVD8tvZuDB6HRW5p4O8ZcuQb4XKkc3yBjkwcODkvnc7GJ69m7HzKlaAuBqYYf_2TckDB0_BmIASJL10oT4ohNKqu6O_0B3Tga0n2gIIfxPW-kOeS9Ko6f6Cdpe5chDylT3gZ68WclZYfiacQZEsti7zl6VOkBcai-kVC4dUZ1zj5ksyaCqKN3BxweNj6hxhhS7RpwVrD4WbpVuqTIQCd20N9uQ=w1280" alt="Security practice map. Understand exposure, design controls, build evidence and earn trust. Services include threat and privacy assessments, security architecture, access controls, secure delivery, vendor reviews, incident readiness and enterprise assurance." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Security practice map. Understand exposure, design controls, build evidence and earn trust. Services include threat and privacy assessments, security architecture, access controls, secure delivery, vendor reviews, incident readiness and enterprise assurance."><span>Image not yet mirrored</span><em>Security practice map. Understand exposure, design controls, build evidence and earn trust. Services include threat and privacy assessments, security architecture, access controls, secure delivery, vendor reviews, incident readiness and enterprise assurance.</em></figure>
 
 Security is a design requirement and a management discipline, not a final checklist. It protects the information, systems and relationships on which the company depends. Done well, security also removes friction from sales, investment and partnership discussions because the company can explain what it protects, how it protects it and who is accountable.
 
@@ -50,7 +50,7 @@ The outcome is not security theatre. It is a company that understands its exposu
 
 ## Finance
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQc7pnJBf3odLnYmN6vA14QNQnmt7OSdZvR9WTdCR6ljvs7yj4MgQHmXYaCb7ce5nlIV9_dU1UXXrAxh-RAHY78R0Jsutvx3jCBWKqiNIVxZV4Z7ZhfsGO6BZkRCeTQQ2TUIiZx0pQfCg5YhCJPoyEkZhE8UeR-bez7NSNNCD6zWmOMdQoJk9xFHLSqwcOQxWI_w5dn3G-a-6djZjUf8VngizpgBtxvaBwa-aho4=w1280" alt="Finance practice map. Test assumptions, model the business, fund the plan and scale with control. Services include cash flow and runway models, unit economics, pricing, fundraising strategy, investor materials and risk management." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Finance practice map. Test assumptions, model the business, fund the plan and scale with control. Services include cash flow and runway models, unit economics, pricing, fundraising strategy, investor materials and risk management."><span>Image not yet mirrored</span><em>Finance practice map. Test assumptions, model the business, fund the plan and scale with control. Services include cash flow and runway models, unit economics, pricing, fundraising strategy, investor materials and risk management.</em></figure>
 
 Finance turns ambition into choices. It shows what a company can afford, how long it has to act, what must be true for the plan to work and which risks become more serious as the company scales. For an early-stage business, it is also the bridge between a promising idea and a fundable company.
 
@@ -62,7 +62,7 @@ Ironstone acts as a trusted analytical partner to founders, executives and board
 
 ## Ethics
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcQJbkisy-34XaA6UDH-mDalZmzeUG1rZ5X4sJ2KfwQoL-bes-s9NeAks97mrWVOG583tj-spdnW5Au9NNy8ETZeMQLmYQLBmd_R5JHvLSNryHExnAzdsmNJtNunnF-MfE1QocFleRf0VScKaSt2BO6q2RhlFa8_YLezRcCFA3oRKKvDxuV1BcApKqqGzY2LJUP4LyYMBkgxFbTxMmv6vyG1KWiPrkRo6YxIj0A=w1280" alt="Ethics pro bono practice map. Map stakeholders, surface externalities, set boundaries and enter the market responsibly. Services include consequence mapping, ethics by design, governance, misuse and scenario workshops, and review of public claims." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Ethics pro bono practice map. Map stakeholders, surface externalities, set boundaries and enter the market responsibly. Services include consequence mapping, ethics by design, governance, misuse and scenario workshops, and review of public claims."><span>Image not yet mirrored</span><em>Ethics pro bono practice map. Map stakeholders, surface externalities, set boundaries and enter the market responsibly. Services include consequence mapping, ethics by design, governance, misuse and scenario workshops, and review of public claims.</em></figure>
 
 Ethics is Ironstone's pro bono practice for new companies whose products may create important consequences beyond the immediate customer. Every business creates externalities. Some affect privacy, fairness, employment, public trust, access, communities or the environment. Those effects are easiest to address while the company and product are still being designed.
 

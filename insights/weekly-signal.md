@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcBBiEDfuJJ9G7vTetq0BhSeFOVZHsB7Ul7u8k4MRjP4yUTvCUSD8kKBK8IvegMDfoWmwJc0Qt8wD7VrzVm0FmeHhg0fLpkJVspOcoi00EKgSPHqCsD3vul_tXGvkAg3hNw9pn7-ZtyzgGCO5U28zgnXSPLEsoDazCVO13KmU-nxsHsrUWCXD-hN9xi3k6nGLPaTQPlHRUqi2Dxq1AlruIJyQRNEk29t1xu40G2=w1280" alt="Volunteers at computer monitors with a Christmas tree and flags in the Santa tracking operations room." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/NORAD_Tracks_Santa_2013_131224-F-UN972-013.jpg?width=1280" alt="Volunteers at computer monitors with a Christmas tree and flags in the Santa tracking operations room." loading="lazy" decoding="async"></figure>
 
 The original Christmas command centre\
 NORAD volunteers at monitors on Christmas Eve, 2013. Photo: [Master Sgt. Charles Marsh, U.S. Air Force / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NORAD_Tracks_Santa_2013_131224-F-UN972-013.jpg), public domain (US federal work).
@@ -29,7 +29,7 @@ While we put up the Christmas lights, spare a thought for the people building th
 
 I suspect 2027 will be the year of the agents. It might also be the year we rediscover the importance of thinking. So here's a Christmas assignment, if you can tear yourself away from the turkey and the Quality Street. Pick one of the five readings below and follow the link. Read the article, not just my synopsis. What did the writer establish? What did they assume? What would change your mind? Then ask an agent to challenge your answer. For goodness' sake, don't let it do all the thinking.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdNBmQlbLgHly-d8CVjzlqzhqgYm10q1WfgWmyvpmyiUHpvnnsv9K4zfu-86bLouSL_cPw7XdEo-PJXqytbxYthcRxBY6zldFgGhbGTzEC0TdIhPvokrSDSjHAwVottqjalJmEvScxSbQJl64oNPaeKPRepqwYdMUykPmMG7L9uzwSVkA3vXC_IE7kudlIMLjzxMGrg1m7oADKQd9xJBf8p9nDCFSSu0lL8KwAycOw=w1280" alt="Elves in red clothes and pointed hats stand at a wooden post office counter with computer screens." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Elves_at_post_office_of_Santa_Claus%27_Workshop_Village_%28Joulupukin_Pajakyla%29_near_Rovaniemi_IMG_2710.jpg?width=1280" alt="Elves in red clothes and pointed hats stand at a wooden post office counter with computer screens." loading="lazy" decoding="async"></figure>
 
 The elves already had an inbox\
 Santa's post office, Rovaniemi, Finland, 2006. Photo: [Jeanie Mackinder / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elves_at_post_office_of_Santa_Claus%27_Workshop_Village_%28Joulupukin_Pajakyla%29_near_Rovaniemi_IMG_2710.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
@@ -40,7 +40,7 @@ December 22 | Anthropic has introduced cross-project messaging in beta for indiv
 
 Before connecting everything, take two projects with one dependency. Give each a defined responsibility, make the exchange traceable and set a stop condition. Then test what happens when one project is wrong. [Read Anthropic's announcement.](https://claude.com/changelog/projects-can-message-each-other)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQek4-lVlaGx3W5fkFtCEwrz0SSYbzCQw-OoCv7xR2AoVXKuHd_JPafnC31lIvFaZ7tLL3cXfXDA7Dmo8EBVHJnoXOa9CuSxByuqn443MXEjSyDh8x3RCAww992zT5vgoJ2hUVO96utsp7U00pB2GOhqN5kiB0qxLNza5mGZ0NMu-yUT6J3ptsB3QRaJaPKYj7KyFpE8pdqc4IBU4EiXRP0YccVGPKOuBWgyyruOmYc=w1280" alt="An empty dining table with festive red chairs, red-and-white china and a chandelier." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg?width=1280" alt="An empty dining table with festive red chairs, red-and-white china and a chandelier." loading="lazy" decoding="async"></figure>
 
 A meeting ready to happen\
 The Eisenhower family's Christmas table setting, 2015. Photo: [National Park Service / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eisenhower_Christmas_Dinner_Table_Setting_%287f64a52c-8eb2-42e9-9344-157cd9c68e48%29.jpg), public domain (US federal work).
@@ -51,7 +51,7 @@ December 22 | OpenAI is rolling out meeting transcription with dots to eligible 
 
 Try following one commitment from the conversation into the work that results. Was it agreed? Who owns it? Did the recipient get what was promised? That is how I'd measure the utility, rather than counting transcripts. [Read the OpenAI release notes (December 22).](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcVejZG_7fNLrrQJrkOTkTRcMwd-DckRO2PLtuPbRe1IL1dth5UYNJCLCLHMF2FYc9uAEx8koCnnamsafqHTUJPc1snSP3sSahaW-HlpJBSzkhh96B3wdBg2TkeJb0Cmjpd5LL3RyfM__j_6zMQ7JuxFKGsFytogs4p7-vqAWEKHj9wjjqoaB1RlC0But8rT40ZWTKC-2tZMsFgJgqoEqoX_xHFGEm3cF8E0xUi=w1280" alt="Several small gingerbread houses with colourful icing and candies on white plates." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gingerbread_houses_struggle.jpg?width=1280" alt="Several small gingerbread houses with colourful icing and candies on white plates." loading="lazy" decoding="async"></figure>
 
 The gingerbread underwriting portfolio\
 Homemade gingerbread houses, 2021. Photo: [Crysmarie80 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gingerbread_houses_struggle.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -62,7 +62,7 @@ December 21 | Reuters reports that insurance executives are reconsidering how po
 
 If you build software for insurers, make it possible to reconstruct an agent's authority, the inputs it used and the actions it took. Draw the chain from permission to loss and recovery. It is the kind of information a risk manager and underwriter will want to see. [Read Reuters' insurance report.](https://www.reuters.com/legal/litigation/ai-poses-harder-to-predict-risks-insurers-2027-2026-12-21/)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf15dRJ1edhPdOkQsUHXvxz6xrB3zSQqqDY5fu4FLDYypASFg2vkOySpb3Xe06xzOz-Wm9ul4czeCzbYIw7XwIoFdIGbvt7oDkt-P2XUPoTRA3eUIBcYbQW6VWEtFfD4NdJN8zti73ZOFVd62yNmUq-wskGu0QIzr4mQLm8VXZiDgzOLFaxpRG0p9gT_hsPP-6cpFCl_zK1yBmIlnHr3VEKY6yxcHKW6eW742JsDmc=w1280" alt="A house at night almost completely covered by colourful Christmas lights." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Calle_Weihnachtshaus.JPG?width=1280" alt="A house at night almost completely covered by colourful Christmas lights." loading="lazy" decoding="async"></figure>
 
 Somebody has to pay the electricity bill\
 Christmas house in Calle, Germany, 2012. Photo: [Corradox / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calle_Weihnachtshaus.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
@@ -73,7 +73,7 @@ December 22 | Reuters describes American data-centre developers reconsidering th
 
 A software vendor can buy compute from a cloud service. Someone still has to build the data centre, finance the grid connection and gain community acceptance. When you price a product for 2027, work out what happens to the business case when the infrastructure or its cost changes. [Read Reuters' data-centre report.](https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf5MqIUyReGAVYAG-XM7JPz1_QwShlqfnllQXor3ZIvsS9Sl06I9luEn6neqeqwYhE0HMOtiuu9FXeZi_kFL49qjjgwrbmGBIJ6C2Fh1DHvKjvkIVgIjuwma3b29hSfCrvN0JqJEsJVTTIDp6jxjiYZUsBRCTlHHeVd9Gp3WuIIp4bDFJlZ4wr2sc97lRs_oZpFB28iMweuYgre53g_KwGC-cmZL2OON6XlBbmQ14g=w1280" alt="A former department store's illuminated window with snowy mountains and miniature elves." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2025_Christmas_display_window_at_former_Toronto_Bay_store.jpg?width=1280" alt="A former department store's illuminated window with snowy mountains and miniature elves." loading="lazy" decoding="async"></figure>
 
 The shop window survives the store\
 A Christmas display at the former Toronto Bay flagship, 2025. Photo: [TheTrolleyPole / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025_Christmas_display_window_at_former_Toronto_Bay_store.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
@@ -92,7 +92,7 @@ Merry Christmas. Here's to a year of better questions.
 
 AI editorial assistance: research, source verification and drafting. Disclosure: I work on OpenAI’s ChatGPT Ads program through Teleperformance.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdCwy_GgzWebp8DMwr6uSn8b_MpKh975LuPslv0Hhyqzfk1GryWzFys7vExS1PRUkQ4KlaFG4f4u3YZKdC9mXL84D8YjlLNUK09z8bmIkTx8qLxuEkIgNVbvnO8fOtVSL9RcikSO4hOmPOCRelZ0cryHm_brwGCwbvucOwzfRaGCaE57aixy4ufQY05bfubIdjEpptsz9dn-UgopByQkDeJ9vbk1tQw5my98fDrOqA=w1280" alt="Five panelists sit on stage at IIT Delhi in front of an orange screen reading “Building Trusted & Purposeful AI.”" loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Five panelists sit on stage at IIT Delhi in front of an orange screen reading “Building Trusted & Purposeful AI.”"><span>Image not yet mirrored</span><em>Five panelists sit on stage at IIT Delhi in front of an orange screen reading “Building Trusted & Purposeful AI.”</em></figure>
 
 Photo: [Photo Division, Government of India](https://www.pib.gov.in/ShowAlbum.aspx?albumid=236660&lang=1&reg=48) · [PIB reuse terms](https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=597&reg=20). IndiaAI and IIT Delhi, December 18, 2026: a panel on building AI systems people can verify.
 
@@ -140,7 +140,7 @@ December 14–15 · [Google’s Gemini agent began](https://blog.google/innovati
 
 December 15–17 · [Microsoft’s shared Copilot plugin registry](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076) became generally available in Word and Excel; PowerPoint was still rolling out. [Microsoft’s Astra rollout](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376) separately added a usage-billed model option for eligible users in Cowork, Word, Excel, PowerPoint and Copilot Studio, with Copilot Chat through Frontier. Eligibility varies by organization and region. The plugin registry is not unrestricted desktop control; Microsoft’s cross-app renewal example is illustrative, not a measured result.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcrO2AayR4tJgmrdYH2UCrx68wS-SWEkeWZGzYTuyEsIGJH7avRK4bwvRrB-ScHvOPMnO9yjCB66VDiO3cgrWK9oAbLGeMnLG11W4y_CtnAjVZ9VNKySijMqO2O_FskvQHAPxO3jEwUSsJ1DmdRQLnLqHBwa75Vo3ZhJPZRswJ6nJRXktj1OZbArmTXXiw=w1280" alt="Ursula von der Leyen and António Costa sit across from Mark Carney at a table with EU and Canadian flags." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Participation_of_Ursula_von_der_Leyen,_in_the_G20_Summit,_in_USA_%28P-071259-00-29%29.jpg?width=1280" alt="Ursula von der Leyen and António Costa sit across from Mark Carney at a table with EU and Canadian flags." loading="lazy" decoding="async"></figure>
 
 Photo: [Dati Bendo / European Commission](https://commons.wikimedia.org/wiki/File:Participation_of_Ursula_von_der_Leyen,_in_the_G20_Summit,_in_USA_%28P-071259-00-29%29.jpg) · © European Union, 2026, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Canada and EU leaders meet at the G20 in Miami, December 14, 2026. Resized for display.
 
@@ -206,7 +206,7 @@ More on AI and the work of consulting: [Rob Tyrie on Substack](https://robtyrie.
 
 AI-assisted research and drafting.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdf6t55LX5Lg-PUHYWppqigm8mz7UQ_FTm_sEmLymxJlXCS6rK5RemkObswidTcxNhr0_ETGMJ2Vg92J45W-obkwA_EfJ0U3AQ7O_2F6hJWUswfFioBIh0sv21DzqPh8jVAeTDWDzKlry4p8DgIUigprNMosoo8VENG_oWPV8znB1QVCL_om7kcRZDAGfIrOBK7ULbaq_9jBvxDBd3pNB7mryqLidZt6MmENtI_1_0=w1280" alt="Two students sit side by side at a wooden desk, smiling as they read the same sheet of paper." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Enseignement_%C3%A0_l%27Ecole_polytechnique_%2849486582981%29.jpg?width=1280" alt="Two students sit side by side at a wooden desk, smiling as they read the same sheet of paper." loading="lazy" decoding="async"></figure>
 
 Photo: [© Collections École Polytechnique / Jérémy Barande · CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Enseignement_%C3%A0_l%27Ecole_polytechnique_%2849486582981%29.jpg) · Archival photo: Carrefour’s AI and data science challenge, February 3, 2020. Resized for display.
 
@@ -312,7 +312,7 @@ AI-assisted research and drafting.
 
 [Follow my writing on Substack](https://robtyrie.substack.com).
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdjmDeNca5OirfyZ3snnSWcZcMayl-fcGfIDGRKzq6NB0P2rw15_qOXccRyEypOtVefM-0acSorEQR4ROyeqpaLb5bPTjLkqPV31XLYNrC5KgPE7GwIrd3y293Ht7nmwvb900ASlVCvMTlI7GZTWXHykymR__xwMLRMF__SR9cj7_tBdkLbCDu6Gpd_ybBANOmPipyNekXH6Q6-zU7wVrvLquB6VWFwNC5SD0YNo3E=w1280" alt="European Union flags outside the Berlaymont building, headquarters of the European Commission in Brussels, photographed June 13, 2015. Archival context, not the December 2026 announcement." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_%2823263673420%29.jpg?width=1280" alt="European Union flags outside the Berlaymont building, headquarters of the European Commission in Brussels, photographed June 13, 2015. Archival context, not the December 2026 announcement." loading="lazy" decoding="async"></figure>
 
 Photo: [Fred Romero · CC BY 2.0](https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_%2823263673420%29.jpg) · EU flags outside the Berlaymont building, Brussels, June 13, 2015. Resized for display.
 
@@ -380,7 +380,7 @@ Five agents, one shared spreadsheet, and a better question about what deserves t
 
 [Read the Black Friday special](../weekly-signal-archive/2026-11-27-black-friday-special/)
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQemTjdeEdXk5S8acOJOdcOvmLVWS1RBAGuVV4e1ZRbcIVVA3PInNJq8CwUx_mGoOOTl7_lr_XUlckHWKJ3aR-2rg7DfumCNLiGH-1H2hHPVY4prAwSodZJQweGXzd0BHJtM9t21IwJol6qd9gd6cBkCqB6Z7wzRAnoi5fA_WNtLtwroS7fo2ZmD4raLY9z2KshUmYsAgubu_Pgrl1sdEPXYltncGRmS1JGYHsq9qtk=w1280" alt="Rows of IBM Blue Gene/P supercomputer racks at Argonne National Laboratory in Illinois, photographed December 10, 2007. Archival illustration of computing infrastructure, not a current Canadian facility." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Blue_Gene_P_supercomputer.jpg?width=1280" alt="Rows of IBM Blue Gene/P supercomputer racks at Argonne National Laboratory in Illinois, photographed December 10, 2007. Archival illustration of computing infrastructure, not a current Canadian facility." loading="lazy" decoding="async"></figure>
 
 Photo: [Argonne National Laboratory · CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg) · Blue Gene/P, Illinois, December 2007. Archival illustration; display crop.
 
@@ -438,7 +438,7 @@ Pick one workflow this week. Name the owner. Write down what the agent may read,
 
 [Follow my writing on Substack](https://robtyrie.substack.com/) for longer essays and analysis. AI-assisted research and drafting.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcg-bRvNHyaOnU5vksn8sb0_hRvMOSPjCXIH5VOLX2o-Ff9hqbmeJZVlhCBmqyVY7cfyRANqPXwe3BIU1zM_9CtH0FGbJXEqecjwXQeFtufyGewu3YxO8jzg-uzn4psNMbHgmVhD2Rz8ql653dBur7sDh75bJmUBuL72wszvG2_1-U80lfAJUnXsum5=w1280" alt="PECO power lines in Philadelphia, photographed December 27, 2016. Archival illustration of electricity infrastructure, not a photograph of the November 2026 PJM proposal." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/PECO_34.5kV_-_Philadelphia,_PA.jpg?width=1280" alt="PECO power lines in Philadelphia, photographed December 27, 2016. Archival illustration of electricity infrastructure, not a photograph of the November 2026 PJM proposal." loading="lazy" decoding="async"></figure>
 
 Photo: [Tonyglen14 · CC BY 2.0](https://commons.wikimedia.org/wiki/File:PECO_34.5kV_-_Philadelphia,_PA.jpg) · PECO power lines, Philadelphia, December 27, 2016. Cropped and resized.
 
@@ -526,7 +526,7 @@ The connection is control. What the agent may read. Where it may act. Whether th
 
 [Follow my writing on Substack](https://robtyrie.substack.com/).
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdbghWR-K5OTfr5xO76sL80FKdw_HzUbjPhA-pKqvLJjceRLDanqM8QBNLhxa3eDyvEaofaLtXtEzwYl0lnNkwpws2X7ASYyw0DwQDTAfVkipWX9T-0LDPyqnYSH8f5IKCxmOusOrUvLxKRoE2uc0cKWpVfcuZNnU0L4Fg6qNPHhds-HOQftnYn8_vZCkfakrOSN5bvOy30NhMCPYyRhCxd8L9xVbBAPBXj0STD8K8=w1280" alt="Australia's Parliament House in Canberra at twilight, photographed September 20, 2017. Archival context for the November 2026 AI-policy proposal, not a photograph of the announcement." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Canberra.jpg?width=1280" alt="Australia's Parliament House in Canberra at twilight, photographed September 20, 2017. Archival context for the November 2026 AI-policy proposal, not a photograph of the announcement." loading="lazy" decoding="async"></figure>
 
 Parliament House, Canberra, September 20, 2017. Photo: [Chondryma · CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Parliament_Canberra.jpg)
 
@@ -652,7 +652,7 @@ The Creation Model has eight energies: Ideate, Think, Make, Do, Judge, Decide, E
 
 AI-assisted research and drafting using Rob Tyrie's editorial brief and writing fingerprint. Business analysis, not investment or legal advice.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdG9IIrWpjKoVTZOtvOatiEXJzfa1F71zkQoKIHRKzHEWNLnC3bq4DwxA2iRa5LjzgihzvDEQScXgAlTieaiWNyJBK-EO2t9feWzPKrTvCXQl6wp7oWHV2gbZNjTJY4qrzbZJ04QbRYy_EWFdECghbPZw7ZEnZghGDPSHtVY4R4fMQ6-e3RogJz2RQvFP_-jqnTXFgBmOuEkTz599r_Udfh4KejxXXcmLRIILdw4_o=w1280" alt="U.S. Capitol at dusk, photographed September 3, 2013 by Martin Falbisoner. Earlier context photograph, not the November 2026 election." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Capitol_at_Dusk_2.jpg?width=1280" alt="U.S. Capitol at dusk, photographed September 3, 2013 by Martin Falbisoner. Earlier context photograph, not the November 2026 election." loading="lazy" decoding="async"></figure>
 
 U.S. Capitol at dusk, Washington, D.C., September 3, 2013. Photo: [Martin Falbisoner · CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg)
 
@@ -720,7 +720,7 @@ The Creation Model has eight energies: Ideate, Think, Make, Do, Judge, Decide, E
 
 AI-assisted research and drafting for Rob Tyrie's Weekly Signal. Business analysis, not a recommendation to buy or sell securities.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdbCf2mV3nqOp9JCtK0gnOfTrRYiqCeV_6kI8MY-Sznr4lK5iszfpjhMOLQVLAVHiNNF-8iXpBtHWAFSbT_o4qiQ1FpGeWy5zG64wsk0slXmana9TZukgaXGhuEE1lHr1UCpyeE9LDQFij8DcplGWyUm7STSG5eqpywO6P_uMHTeZG4SyrV0Il3-FZxu8agGvg98rXjrs_pVUagUUqMg4u-Z47DuMAtCYIDm-i4Uz0=w1280" alt="Bank of Canada headquarters in Ottawa, April 12, 2022. Archival context photograph, not the October 2026 rate announcement." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bank_of_Canada_Facade.jpg?width=1280" alt="Bank of Canada headquarters in Ottawa, April 12, 2022. Archival context photograph, not the October 2026 rate announcement." loading="lazy" decoding="async"></figure>
 
 Bank of Canada headquarters, Ottawa, April 12, 2022. Photo: [方畢可 · CC0](https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Facade.jpg)
 
@@ -780,7 +780,7 @@ The connection to NeoLibrary is worth making. An archive can make someone's work
 
 ## 7. Codex Micro puts agent controls on the desk
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfoq8i9kL_2wAQhJmMxuyOZrCnvEm_32H9ovxI3UblLxBRllB8ptKoNqZDYihHR7kFBz7FmWLp_k-q_Leq2UFtAF_TmVi0Sq_mi8xhlohzxaPtx3w_wqQk9FBO6MozyAmIT1o1eXL_ZU0j72b9h2RlUCo3cMtneQgLWUm6rVimJ6Wp1WhBsHqMNb7ZI=w1280" alt="Codex Micro keypad by OpenAI and Work Louder, showing its translucent keys, dial and joystick. Image credit: OpenAI." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Codex Micro keypad by OpenAI and Work Louder, showing its translucent keys, dial and joystick. Image credit: OpenAI."><span>Image not yet mirrored</span><em>Codex Micro keypad by OpenAI and Work Louder, showing its translucent keys, dial and joystick. Image credit: OpenAI.</em></figure>
 
 Codex Micro keypad, designed with Work Louder. Image: [OpenAI](https://openai.com/supply/co-lab/work-louder/)
 
@@ -804,7 +804,7 @@ Pick one workflow. Follow a decision from the original evidence to the person af
 
 Research and draft prepared with AI using Rob Tyrie's editorial brief.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQc77X9LmrnpwGj5Wq8ls58t1OAPjXGmxjk-dRDHXZccQdOV0TuxewKemXUZdkpYOFOUasFphuGq_NyoVFL2Ftwkk88o327ZsU7IIS22Ae6y3Kw8hx5TZZvNM10elwwOfCljk-2i7F45W0yEVGePHEEGGPu6WnBYFj-prKi1hBrzMvcV3_yP4nWas_ice04=w1280" alt="The U.S. Treasury building seen from the Washington Monument on October 12, 2026. Context photograph, not a photograph of the October 22 policy announcement." loading="lazy" decoding="async"></figure>
+<figure class="mirrored-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_Treasury_Dept_Washington_DC_2026-10-12_11-29-23.jpg?width=1280" alt="The U.S. Treasury building seen from the Washington Monument on October 12, 2026. Context photograph, not a photograph of the October 22 policy announcement." loading="lazy" decoding="async"></figure>
 
 U.S. Treasury building, Washington, D.C., October 12, 2026. Photo: [G. Edward Johnson · CC BY 4.0](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Treasury_Dept_Washington_DC_2026-10-12_11-29-23.jpg)
 

@@ -8,7 +8,7 @@ render_with_liquid: false
 body_h1: true
 ---
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfeM98AWuhql3UfFVYENDfEhqEx9r2o2ik4Cqk8tcCMhymD_Dd4xKb95Q1dgmlq6MofuJHhBSLlJauup6J38rOwIwtu_Is-x8M7a_aj4b20N8WACIZCgy8SWnSZnRs93uY1saTEztN12iD-1UvrWNLn9aXlzgsOpu9bNvmmGLMXXQxng18PlhKG9EOZtjBp0lUH4TkiV0ma9F4W3K-ZopcQL0u0vRUw2IV16OzdZis=w1280" alt="NeoLibrary map connecting Stories, Books, Templates, Glossary, and NFR Patterns." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="NeoLibrary map connecting Stories, Books, Templates, Glossary, and NFR Patterns."><span>Image not yet mirrored</span><em>NeoLibrary map connecting Stories, Books, Templates, Glossary, and NFR Patterns.</em></figure>
 
 # Insights
 

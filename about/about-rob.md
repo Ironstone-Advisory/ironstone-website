@@ -8,7 +8,7 @@ render_with_liquid: false
 ---
 
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQd7I6B6Aq4byL2Sa4xVWJs4Hjd1MS998-dK0j2MVdcd81UMUGOnpoooWGdBMZt_DJqLlUnKumKrrDQOHYIzpofCrJxPNgqMZhOAyKJRIAk_WWiIyV7DwM2JNi2gBFFl0urA8hyMoXmwslIhxLEmgGS7Y443fA0yHdr5_liei20vEcTm8gcKF1SMlD_REBFC2FACoVSR1-DJKHZR7NAOMFZrPQfxHkAWjUhS0HqSAV8=w1280" alt="Portrait of Rob Tyrie, founder of Ironstone Advisory." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Portrait of Rob Tyrie, founder of Ironstone Advisory."><span>Image not yet mirrored</span><em>Portrait of Rob Tyrie, founder of Ironstone Advisory.</em></figure>
 
 Photo: [Gabrielle Tyrie · 2020](../../licensing-and-attribution/)
 
@@ -18,7 +18,7 @@ Founder, Ironstone Advisory
 
 Enterprise software, professional services, insurance and AI. Based in Toronto, working across Canada and the United States.
 
-<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdLtYrQYlgjyUxZbggZs4q30XBnlTsQjo8ZCnxO4uwUJ30VZVRk9QwG8L80NbwXH5EC_MpAZusluaaluA8DJpsaa3YhwpeMcCpsBEjEySXGbzqMfvrtum5JK7VYdL2tQu_DLkNxnAsbQuLd6sEFhP2byXmABk3LTxjfba3oCfm5SzBqoMtvNLJdDNtyHcN5e18KtPxUIokVFwIe7Z7puKJYlacbYKTExxi0pEOc=w1280" alt="Timeline of Rob Tyrie’s software, professional services, insurance, and enterprise AI career." loading="lazy" decoding="async"></figure>
+<figure class="img-pending" role="img" aria-label="Timeline of Rob Tyrie’s software, professional services, insurance, and enterprise AI career."><span>Image not yet mirrored</span><em>Timeline of Rob Tyrie’s software, professional services, insurance, and enterprise AI career.</em></figure>
 
 <div id="h.z1c0jyparca" class="legacy-anchor"></div>
 
