@@ -54,7 +54,7 @@ I can lead the go-to-market work with your sales and marketing teams, delivery l
 
 [Selected work](work/)
 
-<figure class="img-pending" role="img" aria-label="Toronto skyline and CN Tower above the GO Transit rail yards, photographed in September 2019."><span>Image not yet mirrored</span><em>Toronto skyline and CN Tower above the GO Transit rail yards, photographed in September 2019.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfSsecG6rZ8S9r17306cQgirC8CjNaTg9Hgt-bUdErb2UEQ-jfO90pZVTIMbC-4gXMqAsO8tl6JhGsRODd2MQNWUKvUS2g01hY5eHUXJHm_OJ3GTC7YIgg6cKArmYieNz8-hbTI_fZ6tc7WK8vw_CZilRjxaeHSVnfA1Ob-83kRk7SecbYrBaQ5cdItAq8kQKnLaXS-Ol6Kr81w-qpE8GG9r9-sYMn9pM0AC_SD_Y0=w1280" alt="Toronto skyline and CN Tower above the GO Transit rail yards, photographed in September 2019." loading="lazy" decoding="async"></figure>
 
 Photo: [Bernard Spragg · CC0](https://commons.wikimedia.org/wiki/File:Toronto_skyline._%2849366040606%29.jpg)
 
@@ -92,6 +92,8 @@ Start with a workflow worth improving and evidence of what would count as an imp
 
 [Book time](https://calendar.app.google/jL59d3XpvRE3d7rM9)
 
+<div id="h.w9elztd6poj5" class="legacy-anchor"></div>
+
 ## Market Map: should we pilot with U.S. brokers?
 
 A fictional Canadian SaaS company sells broker-intake software. The buyer is the head of operations at a mid-sized U.S. commercial insurance brokerage. Account managers have to chase missing details before they can send a submission to an insurer.
@@ -122,7 +124,7 @@ Our investment work also includes investor due diligence on a $65M insurance bro
 
 [Recent engagements and history](work/) · [Insurance software market entry](what-we-do/insurance-software-market-entry/)
 
-<figure class="img-pending" role="img" aria-label="Portrait of Rob Tyrie, founder of Ironstone Advisory."><span>Image not yet mirrored</span><em>Portrait of Rob Tyrie, founder of Ironstone Advisory.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcW261-rPsY36lfKoLtmvFyqN2BgtOsDmTdUKix0fabVlk_eum5C9ARTqfDK76Bu6-mErwwvreP0lam7wbgi4mSRfezdQ_7jg8Lz2SvCffvS0vOZD_LtudH1Xzs734bxZXhaYFrDNhaBZbtc3zZJkvk2fMxGQqph8Q-CW9oiJY4bbhAZ_jl8Z8H9T9Y_CFnPuwPo_osrawlMx6ib1-6_ez8i8Vz3I_SORPZ6UE6gRU=w1280" alt="Portrait of Rob Tyrie, founder of Ironstone Advisory." loading="lazy" decoding="async"></figure>
 
 Photo: [Gabrielle Tyrie · 2020](licensing-and-attribution/)
 
@@ -150,7 +152,7 @@ Five readings on agent permissions, meetings, insurance risks, data-centre polit
 
 [Read the public issue](insights/weekly-signal/) · [Browse the archive](insights/weekly-signal-archive/) · [Follow my writing on Substack](https://robtyrie.substack.com/)
 
-<figure class="img-pending" role="img" aria-label="Diagram connecting Trust to Security and Ethics, Innovation to Architecture, and Ability to Execute to Finance and Ironstone Methods."><span>Image not yet mirrored</span><em>Diagram connecting Trust to Security and Ethics, Innovation to Architecture, and Ability to Execute to Finance and Ironstone Methods.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcVAZ7Z1bKiych3mzYqxVY4iRMibrQhudWaSMGaBptmHauhMO6F6MXLvveinGxRAyr6DglDLnAr4Fm9yQxKJE_aszvS_2tVvmiSGlmtVu-42B7Ls3ww5aVJA4Sk5WITBHEEwpPFZO5cCLD_IUcU8PskSSeeDI1nLDaAFmLsiIsYsV4reu7nuWvrfbbtG_7Eh7BkXkWHIuP8f1IMt9claqeZOCHcP6h3lqeUTcpL=w1280" alt="Diagram connecting Trust to Security and Ethics, Innovation to Architecture, and Ability to Execute to Finance and Ironstone Methods." loading="lazy" decoding="async"></figure>
 
 ## How we develop the work
 

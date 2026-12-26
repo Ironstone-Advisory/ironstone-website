@@ -8,6 +8,8 @@ render_with_liquid: false
 ---
 
 
+<div id="h.3mnyv6d6h7ud" class="legacy-anchor"></div>
+
 ## The work of thinking in the age of agents
 
 Ironstone Field Note · December 25, 2026
@@ -15,6 +17,8 @@ Ironstone Field Note · December 25, 2026
 A Christmas conversation about Herbert Simon, critical thinking and what I believe will be the year of the agents.
 
 [Read the Field Note](the-work-of-thinking-in-the-age-of-agents/)
+
+<div id="h.gcgbik3iabcw" class="legacy-anchor"></div>
 
 ## A model of creation, put to work on itself
 
@@ -24,6 +28,8 @@ A consultant’s explainer on the eight energies, a software-company example, an
 
 [Read the Field Note](creation-model-put-to-work-on-itself/)
 
+<div id="h.ffti16gyhkvq" class="legacy-anchor"></div>
+
 ## How much of the work can you own with AI?
 
 Ironstone Field Note · December 20, 2026
@@ -31,6 +37,8 @@ Ironstone Field Note · December 20, 2026
 Good at what work? Under which conditions? What can I hand them and expect back?
 
 [Read the Field Note](how-much-of-the-work-can-you-own-with-ai/)
+
+<div id="h.8ksw23vhf8c0" class="legacy-anchor"></div>
 
 ## How do you compete against unlimited tokens?
 
@@ -40,6 +48,8 @@ I had to make a presentation to buy the PCs. Who had to make a presentation to s
 
 [Read the Field Note](how-do-you-compete-against-unlimited-tokens/)
 
+<div id="h.kpwe37b668rr" class="legacy-anchor"></div>
+
 ## Test your games. Test your taste.
 
 Ironstone Field Note · December 9, 2026
@@ -47,6 +57,8 @@ Ironstone Field Note · December 9, 2026
 A sheep tsunami is a good idea for a game. It’s less good when you can’t get a block to go where you want it.
 
 [Read the Field Note](test-your-games-test-your-taste/)
+
+<div id="h.7stvd5xzyo08" class="legacy-anchor"></div>
 
 ## You got better at AI. Did the company?
 
@@ -56,6 +68,8 @@ Your best AI user can get better while the company learns very little. Rob’s A
 
 [Read the full December 5 Field Note online or get the three-page PDF](you-got-better-at-ai-did-the-company/)
 
+<div id="h.8uqfplx6n6n7" class="legacy-anchor"></div>
+
 ## The co-founder question runs both ways.
 
 December 4, 2026 · Rob Tyrie · Field Note
@@ -63,6 +77,8 @@ December 4, 2026 · Rob Tyrie · Field Note
 A late-order dashboard can tell you at four, with admirable precision, that the last truck left at three.
 
 [Read the Field Note and three-page PDF](the-co-founder-question-runs-both-ways/)
+
+<div id="h.5fcv26u4znzn" class="legacy-anchor"></div>
 
 ## Would You Fire the AI That Kept the Peace?
 
@@ -72,6 +88,8 @@ An AI helps keep the peace at an imaginary Pacific port. The deal works. Then th
 
 [Read Would You Fire the AI That Kept the Peace?](would-you-fire-the-ai-that-kept-the-peace/)
 
+<div id="h.ifdh28wzdtaa" class="legacy-anchor"></div>
+
 ## AI cyber risk: put the assessment to work
 
 Rob Tyrie · November 22, 2026 · Field Note
@@ -79,6 +97,8 @@ Rob Tyrie · November 22, 2026 · Field Note
 NCSC's assessment of AI and cyber threats, with my comment on turning it into practical work: trace a business service, examine permissions and recovery, and test whether the change actually helped.
 
 [Read AI cyber risk: put the assessment to work](ai-cyber-risk-ncsc/)
+
+<div id="h.g1ih3k602hqe" class="legacy-anchor"></div>
 
 ## Marketing in 2031 and the Poppy Test
 
@@ -88,6 +108,8 @@ By 2031, marketing could run as a governed control system. A seed company, a Mar
 
 [Read Marketing in 2031 and the Poppy Test](marketing-in-2031-poppy-test/)
 
+<div id="h.a1au40hou111" class="legacy-anchor"></div>
+
 ## November 14, 2026 · Special Field Note
 
 [Everybody's Deploying Agents. Almost Nobody Built the Brakes.](ai-innovation-field-report-2026-11-14/)
@@ -96,6 +118,8 @@ AI is changing how companies build, sell and operate. Ten stories, five connecte
 
 [Read the special Field Note](ai-innovation-field-report-2026-11-14/).
 
+<div id="h.s0p6afvo3f9j" class="legacy-anchor"></div>
+
 ## When Trust Becomes the Attack Surface
 
 Rob Tyrie · November 8, 2026 · Field Note
@@ -103,6 +127,8 @@ Rob Tyrie · November 8, 2026 · Field Note
 A caller claiming to be my bank knew enough about me to sound credible. What would it take to verify the caller before giving them any authority?
 
 [Read the full field note in the November 13 Weekly Signal.](../weekly-signal-archive/2026-11-13/#h.wedympck5s9f)
+
+<div id="h.2tijeutbx81y" class="legacy-anchor"></div>
 
 ## Only Agents Can Close the Loop
 
@@ -175,6 +201,8 @@ Bring one campaign, one handoff or one place where outcomes fail to get back to 
 - [Build The Benchmark Before The Chatbot](./#h.tg0k26j991aa)
 - [About this collection](./#h.633am0h2a74s)
 
+<div id="h.6pi99ym51u9y" class="legacy-anchor"></div>
+
 ## More from the archive
 
 - [NFR Patterns](../nfr-patterns/)
@@ -182,6 +210,8 @@ Bring one campaign, one handoff or one place where outcomes fail to get back to 
 - [What Are These NFRs You Speak Of?](../what-are-these-nfrs-you-speak-of/)
 - [Software and Agile Experimentation](../software-and-agile-experimentation/)
 - [From the Archive](../from-the-archive/)
+
+<div id="h.qcwrdbb1stj8" class="legacy-anchor"></div>
 
 ## Choose a question
 
@@ -201,6 +231,8 @@ Original thinking on insurance, AI, systems and work. Essays develop a full argu
 
 October 25, 2026 · Essay
 
+<div id="h.lf8xulk7dvs1" class="legacy-anchor"></div>
+
 ## [A Bookshelf, a Dataset and the Design of NeoLibrary](bookshelf-dataset-neolibrary/)
 
 A bookshelf becomes a test of NeoLibrary: what the evidence proves, how agents verify changes, and why useful knowledge must retain its history. Rob describes the working dataset, the controls and the failures that are shaping the design.
@@ -209,6 +241,8 @@ A bookshelf becomes a test of NeoLibrary: what the evidence proves, how agents v
 
 October 25, 2026 · Method update
 
+<div id="h.ip94iof6z6al" class="legacy-anchor"></div>
+
 ## Critical Cube
 
 Version 1.5 uses six aspects to examine a question. The earlier five-part guide was restored October 17 and archived October 25.
@@ -216,6 +250,8 @@ Version 1.5 uses six aspects to examine a question. The earlier five-part guide 
 [Read the current six-aspect guide](../../what-we-do/ironstone-methods/ironstone-critical-thinking-cube/) · [Read the earlier five-part guide](critical-cube-earlier-guide/)
 
 October 2, 2026 · Essay
+
+<div id="h.841rt34g6tym" class="legacy-anchor"></div>
 
 ## When the Customer Sends an Agent
 
@@ -229,6 +265,8 @@ But blocking the door is not a durable customer strategy. Agents are becoming a 
 
 This will expose weak economics. Businesses that rely on friction, confusing comparisons or customer exhaustion will feel pressure. That is not a reason to reject the channel. It is a reason to redesign the journey.
 
+<div id="h.kre2j08i5r8d" class="legacy-anchor"></div>
+
 ### Build For The Agent At The Door
 
 Run a controlled shopping exercise against your own experience. Can an authorized agent discover appetite, submit structured information, receive a quote with coverage context and explain the result to its user? Add rate limits, provenance, consent, identity and authority checks. Price the external data calls. Create a human handoff that carries the conversation rather than starting again.
@@ -239,6 +277,8 @@ The winning experience will serve both the customer and the customer's software.
 
 September 29, 2026 · Field Note
 
+<div id="h.kd7dke1jqs6w" class="legacy-anchor"></div>
+
 ## What Happens to Simple SaaS Tools?
 
 What happens to Jira, basic help desks and the thousands of software products built around humans filling forms and moving tickets?
@@ -246,6 +286,8 @@ What happens to Jira, basic help desks and the thousands of software products bu
 They may not disappear. Their visible interface may become less important than the system underneath it. Agents can create, update and reconcile work without a person visiting every screen. The lasting value moves toward trusted state, permissions, workflow rules, audit history and reliable actions exposed through APIs.
 
 That is uncomfortable for software businesses whose product advantage is mostly interface and switching friction. It is an opportunity for products that hold authoritative context and let customers use it safely in new ways.
+
+<div id="h.krw7jwadq52" class="legacy-anchor"></div>
 
 ### Two Questions For Every SaaS Product
 
@@ -259,6 +301,8 @@ The next SaaS layer may be less visible but more consequential. Products will co
 
 September 28, 2026 · Field Note
 
+<div id="h.3pozrhsa2bkg" class="legacy-anchor"></div>
+
 ## How Will We Work Together and Apart?
 
 Most AI productivity stories describe one person becoming faster. The larger change may happen between people.
@@ -266,6 +310,8 @@ Most AI productivity stories describe one person becoming faster. The larger cha
 An agent prepares the analysis, another schedules the work, a third monitors the result, and a person appears only when an exception crosses a threshold. That sounds efficient until two agents use different assumptions, nobody owns the handoff or the human receiving the exception cannot reconstruct how it arrived.
 
 Coordination is the hidden work of organizations. We use meetings, tickets, inboxes and managers to move context and responsibility. Agents will remove some of that friction, but they can also remove the moments when people notice that their understanding differs.
+
+<div id="h.11cpc02kyjw9" class="legacy-anchor"></div>
 
 ### Follow One Piece Of Work End To End
 
@@ -283,6 +329,8 @@ Fix the handoffs before optimizing individual tasks. A collection of fast agents
 
 September 23, 2026 · Essay
 
+<div id="h.milxt7rpcjkt" class="legacy-anchor"></div>
+
 ## Every AI Decision Has an Expiry Date
 
 Most of what banks and insurers decided about AI last year is already out of date.
@@ -294,6 +342,8 @@ I have worked in enterprise software since 1982. Being the sexagenarian in a thi
 The operating response is not to chase every release. It is to make reassessment a habit. Re-run the experiments that failed on capability. Give zombie pilots a kill date. Rewrite instructions that were designed to babysit weaker models. Let agents inspect code and documents, but give each one a named human owner and the least authority it needs. Build evaluations that an underwriter, architect, regulator and customer could all understand.
 
 There is another shift coming from outside the institution. Customers will increasingly send agents to shop, compare and negotiate. A margin that depends on people getting tired, confused or bored at renewal is not a durable margin.
+
+<div id="h.t415x0pgq6ia" class="legacy-anchor"></div>
 
 ### The Monday-Morning Move
 
@@ -309,6 +359,8 @@ Re-test the first group against today's models. Repair the second only where the
 
 September 20, 2026 · Essay
 
+<div id="h.hp786mahd98k" class="legacy-anchor"></div>
+
 ## The Triage Tax: Decision APIs in Insurance
 
 Insurance has paid a triage tax for decades.
@@ -321,6 +373,8 @@ That can be valuable in customer care, fraud referral, underwriting intake and r
 
 The correct frame is signal, never verdict. Let the system clear the obvious work and surface the uncertain middle. Keep consequential decisions with accountable people. Record when they disagree with the model and why; those disagreements are not annoying exceptions. They are the material from which a better system is built.
 
+<div id="h.ifqmsbfn2w2e" class="legacy-anchor"></div>
+
 ### A Safe First Experiment
 
 Choose one intake queue, not an entire value chain. Define five questions whose answers already change routing. Establish confidence bands, including an explicit “I do not know.” Measure missed severity, inappropriate referrals, human overrides and time saved. Only increase autonomy after the error patterns are understood.
@@ -330,6 +384,8 @@ The opportunity is not to remove the underwriter or adjuster. It is to stop spen
 [Original source](https://www.linkedin.com/feed/update/urn:li:activity:7507423451138113536/)
 
 September 14, 2026 · Field Note
+
+<div id="h.e5j01ois5brc" class="legacy-anchor"></div>
 
 ## Embrace, Use, Extend, Support and Amplify
 
@@ -347,6 +403,8 @@ Amplify. Share what works. Turn experiments into methods, reusable assets and be
 
 The order matters. Amplifying before using produces hype. Using without support produces risk. Extending without understanding can magnify weak work.
 
+<div id="h.z1bgg5s37lkw" class="legacy-anchor"></div>
+
 ### Try The Five-Verb Review
 
 Take one AI initiative and ask what evidence exists for each verb. If the organization has embraced and purchased the tool but hasn’t used it, narrow the scope and put it into real work. If it has used the tool but hasn’t supported it, slow down and build the controls. If it has learned something but hasn’t amplified the lesson, document the method.
@@ -357,6 +415,8 @@ Useful AI is not one act of adoption. It is a cycle of capability, practice and 
 
 September 10, 2026 · Essay
 
+<div id="h.7mfh4npoo4l3" class="legacy-anchor"></div>
+
 ## AI Can Save Time Without Improving Decisions
 
 Saving an underwriter ten minutes is not the same as helping an underwriter make a better decision.
@@ -366,6 +426,8 @@ The distinction is easy to lose because time is simple to measure. A faster summ
 The concern I hear underneath the AI discussion is not mainly job loss. It is the loss of senior judgment without a reliable way to pass it on. Insurance craft is full of weak signals, exceptions and context that never made it into the manual. A thirty-year underwriter knows when the facts are individually acceptable but collectively wrong. If AI removes the junior person's exposure to those moments, the organization may save time today while weakening judgment tomorrow.
 
 This is why an efficiency-only business case is incomplete. The system should not merely tell us what it decided. It should create a learning surface: the evidence it used, its uncertainty, the rule it may have applied and the reasons a person accepted or overrode it.
+
+<div id="h.oc4ll77kawbd" class="legacy-anchor"></div>
 
 ### What I Would Measure
 
@@ -383,6 +445,8 @@ Use AI to make expert judgment more visible and transferable. If the system save
 
 September 5, 2026 · Field Note
 
+<div id="h.bxakl1l8c1bq" class="legacy-anchor"></div>
+
 ## AI Memory Should Support Learning and Unlearning
 
 We have spent several years teaching AI systems how we want them to behave. We add a rule when something goes wrong, an example when the model misunderstands us, a preference when the output feels off and a warning when somebody finds a new edge case.
@@ -392,6 +456,8 @@ Eventually the memory file starts to resemble an old organization: every rule on
 But models change. An instruction written to compensate for last year's weakness can interfere with this year's capability. Two reasonable rules can become contradictory. More context begins to create less clarity. This is instruction debt.
 
 Starting from nothing is a useful test but a harsh operating policy. I would rather have a switch. Keep the current memory versioned, run the same tasks with a clean configuration and compare the results. Let the evidence decide what the system still needs.
+
+<div id="h.gcb7herwphah" class="legacy-anchor"></div>
 
 ### Keep, Remove, Relearn
 
@@ -405,6 +471,8 @@ Schedule a clean-room comparison every quarter for important agents. A memory sy
 
 August 31, 2026 · Field Note
 
+<div id="h.wqngkz3i9zcf" class="legacy-anchor"></div>
+
 ## Is Your Brand Recommended by AI?
 
 For years, a company could ask whether it ranked on Google. The emerging question is different: when a customer asks an AI to explain the market, compare approaches or recommend a shortlist, does the company appear at all?
@@ -412,6 +480,8 @@ For years, a company could ask whether it ranked on Google. The emerging questio
 This is not simply SEO with a new acronym. AI answers are assembled from relationships among claims, sources, products, people and external evidence. A brand can have a beautiful website and still be absent because nobody can tell, in plain language, what it knows, what it does and why another credible source would refer to it.
 
 Trying to game the answer will create the same race to noise we saw in search. The better strategy is to become easier to understand and easier to verify.
+
+<div id="h.idewws6uhlmo" class="legacy-anchor"></div>
 
 ### Run A Twenty-Question Visibility Test
 
@@ -431,6 +501,8 @@ The objective is not to be mentioned everywhere. It is to be present in the righ
 
 June 22, 2026 · Field Note
 
+<div id="h.krr7vxqprqtb" class="legacy-anchor"></div>
+
 ## Hybrid Work Is Role-Dependent System Design
 
 Five days in the office is a pattern, not a law of management. Five days remote is also a pattern.
@@ -438,6 +510,8 @@ Five days in the office is a pattern, not a law of management. Five days remote 
 The useful question is not which side has won. It is what the work requires. Some tasks benefit from uninterrupted concentration. Some need rapid collaboration. Some require physical equipment or customer presence. Apprenticeship and tacit knowledge often improve when people share space, but commuting to sit on separate video calls creates very little of either.
 
 Blanket mandates frequently compensate for a weak operating model. Leaders cannot see outcomes clearly, so they measure presence. Teams have not designed how decisions are made or knowledge is shared, so the office becomes the default answer.
+
+<div id="h.o8bnkub913i7" class="legacy-anchor"></div>
 
 ### Design The Week From The Work Backward
 
@@ -456,6 +530,8 @@ Hybrid work makes sense when it is designed. Without design, both office and rem
 
 June 18, 2026 · Field Note
 
+<div id="h.atd4cyx5sdsr" class="legacy-anchor"></div>
+
 ## AI Governance Must Become an Operating System
 
 A policy tells people what the organization believes. An operating system determines what actually happens.
@@ -473,6 +549,8 @@ I would start with six questions:
 
 If those questions cannot be answered, another principles document will not help.
 
+<div id="h.t1leg8cgadrc" class="legacy-anchor"></div>
+
 ### Turn One Principle Into Machinery
 
 Choose a principle such as accountability. Define the named owner, approval boundary, logs, override, incident route and review cadence that make accountability real for one live system. Test the path with a failure scenario. Then repeat for the next material system.
@@ -483,6 +561,8 @@ Governance becomes credible when it can survive an ordinary Tuesday: a vendor up
 
 June 16, 2026 · Essay
 
+<div id="h.ii7xqrpme2hz" class="legacy-anchor"></div>
+
 ## The Structure Around the Model Is the Product
 
 An expensive frontier model can lose to a cheaper model wrapped in a better system.
@@ -492,6 +572,8 @@ That is not an argument for buying the cheapest model. It is an argument for not
 A prompt can produce an impressive result once. An operating method must produce a reviewable result repeatedly. This is especially important in banking, insurance and legacy software, where an answer that is plausible but wrong can travel surprisingly far before somebody discovers it.
 
 Model capability will continue to improve and become less expensive. The scarce assets will be good problem decomposition, authoritative context, evaluations, permissions, failure handling and people who recognize when the system has crossed from useful into unsafe.
+
+<div id="h.amek1b2yi1n4" class="legacy-anchor"></div>
 
 ### Remove The Model Name From The Diagram
 
@@ -511,6 +593,8 @@ Now test more than one model inside that structure. If the entire design collaps
 
 June 16, 2026 · Field Note
 
+<div id="h.e8l2h4b1plii" class="legacy-anchor"></div>
+
 ## Make Work Ready for Humans
 
 The optimistic case for AI in commercial insurance is not “remove the underwriter.” It is “stop handing the underwriter unfinished work.”
@@ -518,6 +602,8 @@ The optimistic case for AI in commercial insurance is not “remove the underwri
 A submission can arrive with documents in five formats, missing fields, inconsistent names and an exposure buried on page eighty-three. Before anybody applies underwriting judgment, somebody has to assemble the case. That mechanical work consumes the same scarce capacity as the decision itself.
 
 An agent can read, classify, cross-check, request missing material and prepare a referral against appetite. The resulting package should be ready for a human to agree, disagree or ask a better question. This matters: the human is not decorating an automated decision. The system is preparing evidence for an accountable one.
+
+<div id="h.a2k1mmlfdngz" class="legacy-anchor"></div>
 
 ### Define “Decision-Ready” Before Automating
 
@@ -531,6 +617,8 @@ The aim is larger, better books of business with expert attention applied where 
 
 June 16, 2026 · Field Note
 
+<div id="h.ys71vv8t5nf5" class="legacy-anchor"></div>
+
 ## Applied AI Is Becoming Visible in Insurer Results
 
 Insurance AI is moving out of the innovation presentation and into operating results.
@@ -540,6 +628,8 @@ That shift changes the conversation. Once a public company connects AI investmen
 This can produce healthy pressure and bad behaviour. Healthy pressure moves investment toward useful work. Bad pressure encourages inflated claims, broad platform purchases and pilots designed to impress rather than improve the business.
 
 The strongest use cases are also broadening. Coding assistance mattered first because it was measurable and close to technical teams. The harder value now sits in pricing, submissions, underwriting, claims, distribution and performance analysis. Those areas require domain ownership, not an AI team arriving with a general-purpose tool.
+
+<div id="h.4sq3nvo6azan" class="legacy-anchor"></div>
 
 ### Put The Portfolio On A CFO-Readable Page
 
@@ -551,6 +641,8 @@ If nobody outside the AI team can see the value, it may still be research, and t
 
 June 16, 2026 · Field Note
 
+<div id="h.70oesv87gd9" class="legacy-anchor"></div>
+
 ## Judgment, Empathy and Critical Thinking Remain Human Advantages
 
 It is tempting to make a reassuring list of things people will always do better than AI. I would be careful with “always.” Models will improve, and they can already produce language that sounds patient, thoughtful and empathetic.
@@ -558,6 +650,8 @@ It is tempting to make a reassuring list of things people will always do better 
 Sounding empathetic is not the same as carrying responsibility for another person. Judgment is more than selecting an answer. It includes recognizing what is missing, understanding consequence, explaining a choice and remaining present when the choice turns out to be wrong.
 
 That is the human advantage worth designing around: not a mystical quality that technology can never touch, but accountable judgment exercised in relationships and context.
+
+<div id="h.ms3igh2qw3jg" class="legacy-anchor"></div>
 
 ### Put People Where Consequence Meets Ambiguity
 
@@ -571,6 +665,8 @@ The objective is not to prove that humans are superior. It is to combine machine
 
 June 12, 2026 · Essay
 
+<div id="h.8leg6ng0vpi2" class="legacy-anchor"></div>
+
 ## Supervision Without Rules
 
 Bank examiners are asking about a specific model. That marks a change.
@@ -580,6 +676,8 @@ For several years, institutions could answer AI questions with principles: fairn
 This creates supervision before the rules feel complete. It is uncomfortable, but not irrational. Models are entering legacy systems faster than legislation can describe every implementation. Waiting for a perfect rulebook is not a strategy for either the institution or the regulator.
 
 Cross-border organizations face an additional problem. The binding standard may come from the jurisdiction with the clearest or strictest expectations, not the one with the largest operation. A global institution cannot realistically maintain one inventory for Canada, another for the United States and a third for the technology team. The operational facts should be the same even where the legal treatment differs.
+
+<div id="h.rjj4oasxjhmg" class="legacy-anchor"></div>
 
 ### What A Board Should Ask For
 
@@ -599,6 +697,8 @@ This is not paperwork for its own sake. It is the minimum information needed to 
 
 March 24, 2025 · Field Note
 
+<div id="h.kia56h8sk2re" class="legacy-anchor"></div>
+
 ## From Excel Model to Governed API
 
 An insurance spreadsheet is often dismissed as something waiting to be replaced. In reality, it may be the most inspectable version of the business logic the company has.
@@ -606,6 +706,8 @@ An insurance spreadsheet is often dismissed as something waiting to be replaced.
 Turning that model into an API can make pricing, eligibility or explanation available inside digital journeys and AI conversations. It can reduce re-keying and allow the same approved logic to operate consistently across channels. The spreadsheet becomes a kind of digital twin of the calculation that business experts already know.
 
 But an API can scale a mistake as efficiently as it scales a good rule. Hidden links, manual overrides, stale assumptions and undocumented cells do not become governed simply because they are online.
+
+<div id="h.h0y2w2ll7qp7" class="legacy-anchor"></div>
 
 ### Modernize In This Order
 
@@ -621,6 +723,8 @@ The useful transformation is not Excel to AI. It is understandable business logi
 
 November 26, 2024 · Essay
 
+<div id="h.v2cxlmq6p0w9" class="legacy-anchor"></div>
+
 ## The Business as a Big Set of Functional Spreadsheets
 
 Imagine having fifteen years of a customer's travel history organized well enough to help them understand risk, negotiate coverage and make a better decision. Now imagine the equivalent across an enterprise.
@@ -630,6 +734,8 @@ Much of a business can be understood as a big set of functional spreadsheets. No
 The fashionable response is to call spreadsheets technical debt and replace them. That misses what they contain. A pricing workbook, claims calculator or capacity model may be an executable record of years of domain knowledge. The problem is not that it is a spreadsheet. The problem is that ownership, provenance, testing and access are unclear.
 
 The consumer version is even more sensitive. Travel, health and financial records can create enormous value and enormous harm. Useful analysis does not erase the boundary between information a company can process and information a person should control.
+
+<div id="h.5vmdj4y2gj17" class="legacy-anchor"></div>
 
 ### Start With The Consequential Workbook
 
@@ -641,6 +747,8 @@ The goal is not a spreadsheet bonfire. It is to turn valuable business logic int
 
 July 14, 2024 · Essay
 
+<div id="h.w67lzfhnogl8" class="legacy-anchor"></div>
+
 ## RAG Beyond the Demo
 
 It is easy to make a document chat demo. It is much harder to build a retrieval system that deserves a place in a critical workflow.
@@ -651,6 +759,8 @@ There is no single RAG architecture. An enterprise may need different stores and
 
 The central requirement is evidence. A team should be able to show that a particular design reduces error on work that matters, not merely that it looks convincing in a demonstration.
 
+<div id="h.tg0k26j991aa" class="legacy-anchor"></div>
+
 ### Build The Benchmark Before The Chatbot
 
 Collect real questions, including ambiguous ones and questions whose correct answer is “insufficient evidence.” Test them against stale documents and conflicting authorities. Label the sources a good practitioner would use. Measure retrieval recall separately from answer quality. Track citation accuracy, unsupported claims and appropriate refusal.
@@ -658,6 +768,8 @@ Collect real questions, including ambiguous ones and questions whose correct ans
 Then compare architectures. Use multiple indexes where the information really has different authority or structure. A production retrieval system is not a clever search box. It is an evidence system with a conversational surface.
 
 [Original source](https://www.linkedin.com/posts/robtyrie_rag-rag-architectures-have-many-patterns-activity-7218226345934245888-qyqx)
+
+<div id="h.633am0h2a74s" class="legacy-anchor"></div>
 
 ## About this collection
 

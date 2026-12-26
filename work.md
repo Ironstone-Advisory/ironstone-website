@@ -14,6 +14,8 @@ The summaries below describe work across product development, growth and investm
 
 Ironstone's work connects software, customers, capital and delivery. These selected engagement summaries show the kinds of problems we work on. The detailed case studies are in preparation.
 
+<div id="h.gbmcn1ta9lmf" class="legacy-anchor"></div>
+
 ## Selected engagements
 
 ### A software product's first enterprise customer

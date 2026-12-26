@@ -17,3 +17,12 @@
 - **Redirect links:** a few buttons on the live site link through `google.com/url` redirects. They are kept as the site has them.
 
 The live site keeps changing. This snapshot is dated; a later capture should be added as a new commit, not written over this one.
+
+## Repair, 2026-12-26
+
+This section adds to the notes above and does not replace them. The repair is described in [docs/repairs/2026-12-26-repair-notes.md](docs/repairs/2026-12-26-repair-notes.md).
+
+- **Images:** 62 of the 65 placeholders now link to an image at its public source: the Google Sites image host the live page uses (45), or the Wikimedia Commons file named in the page's own credit line (17). The image files are not copied into this repository. Whether each one displays is checked on the live mirror after merge. Three placeholders stay: two covers whose live page showed no image address, and one figure inside an embedded frame.
+- **In-page links:** in the local build, each of the 112 Google Sites links of the form `#h.…` now has a matching anchor before its heading: 108 matched by heading text and 4 by a live scroll check, one of those on weaker evidence.
+- **Titles:** the ten pages that showed their title twice now have one H1.
+- **`/home`:** in the local build, the old Google Sites home address leads to the mirror's home page.

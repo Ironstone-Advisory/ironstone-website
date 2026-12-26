@@ -48,4 +48,4 @@ Confabulamur, ergo sumus. We converse, therefore we are.
 - [What We Do](../what-we-do/): the work clients can engage us to do
 - [Contact](contact/): book a conversation or write to Rob
 
-<figure class="img-pending" role="img" aria-label="Timeline of Rob Tyrie’s software career from 1982 through NexJ, Salesforce, Ironstone Advisory, and current enterprise AI work."><span>Image not yet mirrored</span><em>Timeline of Rob Tyrie’s software career from 1982 through NexJ, Salesforce, Ironstone Advisory, and current enterprise AI work.</em></figure>
+<figure class="mirrored-img"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcp-jNZWLsqDie2ntbvoa4Hqcrdq6oOzB2c2WWviZqg0_SzaVWQJdTqZnZJZy9N6n3EI7Yq3rM-SLn4uTDwfAKTWhXymbWXTGu1FXYL0_H9ElCsgdqlM4Bgj4F90i_6c3y0Ymcr4asxRUOgD4emIqCkezTzyx24AQrrRBCxzRk3ojz-OoEcVreV54lOfARyXEdYDz73wTsvV4AXCtTcuzy4jaBJuvg6Nd8HUgiSbrs=w1280" alt="Timeline of Rob Tyrie’s software career from 1982 through NexJ, Salesforce, Ironstone Advisory, and current enterprise AI work." loading="lazy" decoding="async"></figure>

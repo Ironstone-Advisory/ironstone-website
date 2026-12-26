@@ -18,6 +18,8 @@ render_with_liquid: false
 [Lives, Society & Imagination](./#h.n8mzht1javpu)
 [Book cover gallery](./#h.ih1mwgvgtap1)
 
+<div id="h.ll4uuio70ix2" class="legacy-anchor"></div>
+
 ## Books are knowledge machines
 
 I think books are knowledge machines that change the world and your chances at success. I read every day. Some books stay close at hand because I use them in software and professional services: economics, marketing, accounting, architecture, development, sales, creativity, strategy and design.
@@ -32,9 +34,13 @@ An AI conversation or a good summary can help you explore a book. Neither replac
 
 Restored from the original Book Shelf introduction and lightly edited October 17, 2026. The current 30-book collection and its cover links are unchanged.
 
+<div id="h.yjhxpl248b6d" class="legacy-anchor"></div>
+
 ## 30 books, six lenses
 
 Explore the six reading sections below. Each title opens its Amazon Canada page. The cover gallery follows the reading list, and every original book cover is retained.
+
+<div id="h.r3qzqsy6upl7" class="legacy-anchor"></div>
 
 ## Thinking & Judgment
 
@@ -48,6 +54,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 
 [The Scout Mindset](https://www.amazon.ca/dp/0735217556) Julia Galef
 
+<div id="h.7v88e1f771r" class="legacy-anchor"></div>
+
 ## Systems & Complexity
 
 [Doughnut Economics](https://www.amazon.ca/dp/1847941397) Kate Raworth
@@ -59,6 +67,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 [The Fifth Discipline](https://www.amazon.ca/dp/0385517254) Peter M. Senge
 
 [The Black Swan](https://www.amazon.ca/dp/081297381X) Nassim Nicholas Taleb
+
+<div id="h.2nqgmgyahx2x" class="legacy-anchor"></div>
 
 ## Software & Architecture
 
@@ -72,6 +82,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 
 [The Design of Everyday Things](https://www.amazon.ca/dp/0465050654) Don Norman
 
+<div id="h.5fh9g8ak0gfx" class="legacy-anchor"></div>
+
 ## AI & the Future
 
 [The Coming Wave](https://www.amazon.ca/dp/0593593952) Mustafa Suleyman
@@ -83,6 +95,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 [Co-Intelligence](https://www.amazon.ca/dp/059371671X) Ethan Mollick
 
 [The Alignment Problem](https://www.amazon.ca/dp/0393868338) Brian Christian
+
+<div id="h.1fyxab5i9gtv" class="legacy-anchor"></div>
 
 ## Change & Execution
 
@@ -96,6 +110,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 
 [Team of Teams](https://www.amazon.ca/dp/1591847486) Stanley McChrystal et al.
 
+<div id="h.n8mzht1javpu" class="legacy-anchor"></div>
+
 ## Lives, Society & Imagination
 
 [Leonardo da Vinci](https://www.amazon.ca/dp/1501139169) Walter Isaacson
@@ -107,6 +123,8 @@ Explore the six reading sections below. Each title opens its Amazon Canada page.
 [Crosshairs](https://www.amazon.ca/dp/1982146036) Catherine Hernandez
 
 [Why Fish Don't Exist](https://www.amazon.ca/dp/1501160346) Lulu Miller
+
+<div id="h.ih1mwgvgtap1" class="legacy-anchor"></div>
 
 ## Book cover gallery
 

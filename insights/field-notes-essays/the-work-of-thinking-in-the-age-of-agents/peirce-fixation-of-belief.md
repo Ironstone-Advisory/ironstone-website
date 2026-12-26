@@ -5,6 +5,7 @@ permalink: /insights/field-notes-essays/the-work-of-thinking-in-the-age-of-agent
 source_url: "https://www.ironstoneadvisory.com/insights/field-notes-essays/the-work-of-thinking-in-the-age-of-agents/peirce-fixation-of-belief"
 fetched_utc: "2026-12-26T21:12:36Z"
 render_with_liquid: false
+body_h1: true
 ---
 
 IRONSTONE ADVISORY
