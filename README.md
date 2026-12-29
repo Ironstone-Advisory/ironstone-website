@@ -11,6 +11,7 @@ The live Google Site is the original and is edited separately. This repo copies 
 | `index.md` and the folders beside it | The site as Jekyll pages, at the same routes as the live site (for example `/what-we-do/agentic-systems/`). |
 | `capture/` | The raw capture: one Markdown file per public page, with front matter giving the title, source URL and UTC fetch time. Not built into the site. |
 | `manifest.csv` | Every route, its live URL, title, fetch time, and SHA-256 of both the capture file and the site file. |
+| `manifest-delta-*.csv` | Routes added or changed after the first capture, with the same fields. The first manifest is kept as it was. |
 | `_layouts/`, `_data/nav.yml`, `assets/` | A small theme that follows the live site's colours, typeface (Raleway), header, banner and footer. |
 | `CAPTURE-NOTES.md` | How the capture was made and what it leaves out. |
 | `LICENSE`, `LICENSE-NOTICE.md` | Copyright and credits. |
