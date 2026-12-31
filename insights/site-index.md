@@ -3,7 +3,7 @@ layout: default
 title: "Site Index"
 permalink: /insights/site-index/
 source_url: "https://www.ironstoneadvisory.com/insights/site-index"
-fetched_utc: "2026-12-26T21:13:35Z"
+fetched_utc: "2026-12-31T14:31:00Z"
 render_with_liquid: false
 ---
 
@@ -64,13 +64,21 @@ Find Ironstone Advisory services, methods, essays, weekly issues and historical 
 
 [From Excel Model to Governed API](../field-notes-essays/from-excel-model-to-governed-api/)
 
+[Insurance is not one market](../field-notes-essays/insurance-is-not-one-market/)
+
+[I’d like to see the other six.](../field-notes-essays/id-like-to-see-the-other-six/)
+
 [RAG Beyond the Demo](../field-notes-essays/rag-beyond-the-demo/)
+
+[Ten minutes on the same cube](../field-notes-essays/ten-minutes-on-the-same-cube/)
 
 [The Structure Around the Model Is the Product](../field-notes-essays/structure-around-the-model/)
 
 [The Triage Tax: Decision APIs in Insurance](../field-notes-essays/triage-tax-decision-apis-insurance/)
 
 [When the Customer Sends an Agent](../field-notes-essays/when-the-customer-sends-an-agent/)
+
+[Would somebody please buy the last car?](../field-notes-essays/predictions-for-2027/)
 
 [From the Archive](../from-the-archive/)
 
@@ -133,6 +141,8 @@ Find Ironstone Advisory services, methods, essays, weekly issues and historical 
 [neolibrary-commons](https://github.com/Ironstone-Advisory/neolibrary-commons)
 
 [neocrm](https://github.com/Ironstone-Advisory/neocrm)
+
+[neomarketing](https://github.com/Ironstone-Advisory/neomarketing)
 
 [bullshit-compass-v2](https://github.com/Ironstone-Advisory/bullshit-compass-v2)
 

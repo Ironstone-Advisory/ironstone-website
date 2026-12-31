@@ -8,6 +8,36 @@ render_with_liquid: false
 ---
 
 
+<div id="h.pqzqjk38w3uz" class="legacy-anchor"></div>
+
+## Would somebody please buy the last car?
+
+Ironstone Field Note · December 28, 2026
+
+My 50 predictions for 2027, plus one. I think I can be right about Canada, China and the automobile industry and still be out by one car.
+
+[Read the Field Note](predictions-for-2027/)
+
+<div id="h.w98ge9lu5ke" class="legacy-anchor"></div>
+
+## I’d like to see the other six.
+
+Ironstone Field Note · December 27, 2026
+
+Two fictional insurance campaigns. The same $1,200 ad bill. One gets twice as many inquiries a producer accepts. I’m still missing six answers.
+
+[Read the Field Note](id-like-to-see-the-other-six/)
+
+<div id="h.eiilg5bcbzcv" class="legacy-anchor"></div>
+
+## Insurance is not one market
+
+Ironstone Field Note · December 27, 2026
+
+From functional models to agentic systems. Pick one insurance market and one capability. Bring one observable problem to the map.
+
+[Read the Field Note](insurance-is-not-one-market/)
+
 <div id="h.3mnyv6d6h7ud" class="legacy-anchor"></div>
 
 ## The work of thinking in the age of agents
@@ -37,6 +67,16 @@ Ironstone Field Note · December 20, 2026
 Good at what work? Under which conditions? What can I hand them and expect back?
 
 [Read the Field Note](how-much-of-the-work-can-you-own-with-ai/)
+
+<div id="h.a4hll04txyif" class="legacy-anchor"></div>
+
+## Ten minutes on the same cube
+
+Ironstone Field Note · December 20, 2026
+
+My scoreboard can tell you who won by 3.88 seconds. I’d give it one more job.
+
+[Read the Field Note](ten-minutes-on-the-same-cube/)
 
 <div id="h.8ksw23vhf8c0" class="legacy-anchor"></div>
 
@@ -144,9 +184,13 @@ Bring one campaign, one handoff or one place where outcomes fail to get back to 
 
 <!-- Page contents list (in-page anchor links) -->
 
+- [Would somebody please buy the last car?](./#h.pqzqjk38w3uz)
+- [I’d like to see the other six.](./#h.w98ge9lu5ke)
+- [Insurance is not one market](./#h.eiilg5bcbzcv)
 - [The work of thinking in the age of agents](./#h.3mnyv6d6h7ud)
 - [A model of creation, put to work on itself](./#h.gcgbik3iabcw)
 - [How much of the work can you own with AI?](./#h.ffti16gyhkvq)
+- [Ten minutes on the same cube](./#h.a4hll04txyif)
 - [How do you compete against unlimited tokens?](./#h.8ksw23vhf8c0)
 - [Test your games. Test your taste.](./#h.kpwe37b668rr)
 - [You got better at AI. Did the company?](./#h.7stvd5xzyo08)

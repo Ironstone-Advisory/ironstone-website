@@ -3,16 +3,14 @@ layout: default
 title: "Ironstone Advisory"
 permalink: /
 source_url: "https://www.ironstoneadvisory.com/home"
-fetched_utc: "2026-12-26T21:07:09Z"
+fetched_utc: "2026-12-31T14:34:00Z"
 render_with_liquid: false
 ---
 
 
-## Build it. Test it. Decide.
+## Make and sell software to insurance and financial firms.
 
-Fractional AI-driven go-to-market leadership for SaaS companies
-
-Getting to market takes decisions and execution. Choose the customers you can serve well. Give them a reason to buy. Then connect marketing, sales and delivery so a promising conversation can become profitable business.
+I’m Rob Tyrie. I help teams turn ideas into systems and build a repeatable way to make and sell software.
 
 [Book a 30-minute GTM review](https://calendar.app.google/jL59d3XpvRE3d7rM9)
 
@@ -24,9 +22,15 @@ Bring one offer, one target market or one place your pipeline gets stuck.
 
 See what a pricing team would test before funding a software pilot.
 
-I’m Rob Tyrie. I work with founders and operators of service firms and other mid-sized businesses as a fractional AI-driven GTM lead. I join your team for a quarter to sharpen one offer, choose the market, run focused campaigns and help sales follow through. AI and agentic systems support the research, preparation and repeated work. People own the decisions. We judge progress through qualified opportunities, proposals and the business they produce.
+## From idea to repeatable business.
 
-One Quarter
+Bring an idea, a product or a market opportunity. We work through the system, make and test what customers need, then build a repeatable way to sell and deliver it.
+
+Choose the support that fits: business and software architecture, market entry and fractional GTM, professional services practice design, or agentic systems.
+
+## Fractional go-to-market: one quarter on your team
+
+I work with founders and operators of service firms and other mid-sized businesses as a fractional AI-driven GTM lead. I join your team for a quarter to sharpen one offer, choose the market, run focused campaigns and help sales follow through. AI and agentic systems support the research, preparation and repeated work. People own the decisions. We judge progress through qualified opportunities, proposals and the business they produce.
 
 ### One offer. One market. One test worth running.
 
@@ -116,7 +120,7 @@ Ironstone's work includes helping a Hong Kong software company enter the US and 
 
 ### Systems we are building
 
-Our current development work includes NeoLibrary, the Ironstone Brain Library and NeoCRM. These projects inform how we design business memory, relationship intelligence and governed agentic systems. They are works in progress, not finished products presented as client results.
+Our current development work includes NeoLibrary, the Ironstone Brain Library, NeoCRM and NeoMarketing. These projects inform how we design business memory, relationship intelligence and governed agentic systems. They are works in progress, not finished products presented as client results.
 
 [Explore our work](work/) · [About Rob](about/about-rob/)
 

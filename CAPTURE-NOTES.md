@@ -30,3 +30,11 @@ This section adds to the notes above and does not replace them. The repair is de
 ## Correction, 2026-12-26 (later)
 
 The image line in the repair section above overstated the result. After merge, most Google-hosted image addresses returned errors. The correction in [docs/repairs/2026-12-26-image-fix.md](docs/repairs/2026-12-26-image-fix.md) leaves 37 images linked (34 on Wikimedia Commons, 3 on Google's host, each tested) and 28 placeholders.
+
+## Addition, 2026-12-29
+
+This section adds to the notes above and does not replace them. Three field notes published after the December 26 capture were captured on December 29, 2026, 23:02 to 23:06 UTC, by the same method, and added with their index entries: Would somebody please buy the last car?, I’d like to see the other six. and Insurance is not one market. Details are in [docs/repairs/2026-12-29-december-field-notes.md](docs/repairs/2026-12-29-december-field-notes.md) and [manifest-delta-2026-12-29.csv](manifest-delta-2026-12-29.csv). The coverage counts above describe the December 26 capture only.
+
+## Parity check, 2026-12-31
+
+This section adds to the notes above and does not replace them. One more field note and two changed pages (home and Site Index) were captured on December 31, 2026, about 14:30 to 14:45 UTC, by the same method. New captures of changed pages go in `capture/2026-12-31/`, so the December 26 captures stay as they were. Details are in [docs/repairs/2026-12-31-parity-check.md](docs/repairs/2026-12-31-parity-check.md) and [manifest-delta-2026-12-31.csv](manifest-delta-2026-12-31.csv).
