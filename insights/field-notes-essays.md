@@ -68,6 +68,16 @@ Good at what work? Under which conditions? What can I hand them and expect back?
 
 [Read the Field Note](how-much-of-the-work-can-you-own-with-ai/)
 
+<div id="h.a4hll04txyif" class="legacy-anchor"></div>
+
+## Ten minutes on the same cube
+
+Ironstone Field Note · December 20, 2026
+
+My scoreboard can tell you who won by 3.88 seconds. I’d give it one more job.
+
+[Read the Field Note](ten-minutes-on-the-same-cube/)
+
 <div id="h.8ksw23vhf8c0" class="legacy-anchor"></div>
 
 ## How do you compete against unlimited tokens?
@@ -180,6 +190,7 @@ Bring one campaign, one handoff or one place where outcomes fail to get back to 
 - [The work of thinking in the age of agents](./#h.3mnyv6d6h7ud)
 - [A model of creation, put to work on itself](./#h.gcgbik3iabcw)
 - [How much of the work can you own with AI?](./#h.ffti16gyhkvq)
+- [Ten minutes on the same cube](./#h.a4hll04txyif)
 - [How do you compete against unlimited tokens?](./#h.8ksw23vhf8c0)
 - [Test your games. Test your taste.](./#h.kpwe37b668rr)
 - [You got better at AI. Did the company?](./#h.7stvd5xzyo08)
